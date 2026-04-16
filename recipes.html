@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Recipes – Mise en Place</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ════════════════════════════════════════
+         HEADER (identical structure to index.html)
+    ═════════════════════════════════════════ -->
+    <header class="site-header">
+      <div class="site-header__inner container">
+
+        <div class="site-identity">
+          <a href="index.html" class="site-logo" aria-label="Mise en Place — return to homepage">
+            <span class="site-logo__text" aria-hidden="true">M</span>
+            <span class="site-name">Mise en Place</span>
+          </a>
+        </div>
+
+        <nav aria-label="Primary navigation">
+          <button
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            aria-label="Open navigation menu"
+          >
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+
+          <ul id="primary-nav" class="nav-list" role="list">
+            <li class="nav-list__item">
+              <a href="index.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="recipes.html" class="nav-link" aria-current="page">Recipes</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="about.html" class="nav-link">About</a>
+            </li>
+          </ul>
+        </nav>
+
+      </div>
+    </header>
+
+    <!-- ════════════════════════════════════════
+         MAIN
+    ═════════════════════════════════════════ -->
+    <main id="main-content">
+
+      <!-- ── Page intro ─────────────────────── -->
+      <section class="page-intro" aria-labelledby="page-heading">
+        <div class="container">
+          <h1 id="page-heading" class="page-intro__title">All Recipes</h1>
+          <p class="page-intro__subtitle">
+            Browse the full collection. Use the filters below to find
+            exactly what you're in the mood to cook.
+          </p>
+        </div>
+      </section>
+
+      <!-- ── Recipe browser ────────────────── -->
+      <section class="recipe-browser" aria-labelledby="browser-heading">
+        <div class="container">
+
+          <!-- visually hidden heading keeps the landmark meaningful -->
+          <h2 id="browser-heading" class="visually-hidden">Browse and filter recipes</h2>
+
+          <!-- Filter bar -->
+          <div class="filter-bar">
+            <div
+              class="filter-bar__group"
+              role="group"
+              aria-label="Filter recipes by category"
+            >
+              <button
+                class="filter-btn active"
+                data-filter="all"
+                aria-pressed="true"
+              >
+                All
+              </button>
+              <button
+                class="filter-btn"
+                data-filter="breakfast"
+                aria-pressed="false"
+              >
+                Breakfast
+              </button>
+              <button
+                class="filter-btn"
+                data-filter="lunch"
+                aria-pressed="false"
+              >
+                Lunch
+              </button>
+              <button
+                class="filter-btn"
+                data-filter="dinner"
+                aria-pressed="false"
+              >
+                Dinner
+              </button>
+              <button
+                class="filter-btn"
+                data-filter="snacks"
+                aria-pressed="false"
+              >
+                Snacks
+              </button>
+              <button
+                class="filter-btn"
+                data-filter="desserts"
+                aria-pressed="false"
+              >
+                Desserts
+              </button>
+            </div>
+          </div>
+
+          <!-- Results count — announced by screen readers on change -->
+          <p class="results-summary">
+            <span
+              class="results-count"
+              aria-live="polite"
+              aria-atomic="true"
+            ></span>
+          </p>
+
+          <!-- Recipe grid -->
+          <ul class="recipe-grid" role="list">
+
+            <!-- ── 1. Fluffy Buttermilk Pancakes ── -->
+            <li class="recipe-card" data-category="breakfast">
+              <article aria-labelledby="recipe-pancakes">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Stack of golden buttermilk pancakes topped with a pat of butter and a drizzle of maple syrup"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Breakfast</span>
+                  <h3 id="recipe-pancakes" class="recipe-card__title">
+                    Fluffy Buttermilk Pancakes
+                  </h3>
+                  <p class="recipe-card__description">
+                    Light, cloud-soft pancakes with crispy edges —
+                    the kind worth waking up early for.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT10M">10 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Cook</dt>
+                      <dd><time datetime="PT20M">20 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-template.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe for Fluffy Buttermilk Pancakes"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <!-- ── 2. Avocado Toast ── -->
+            <li class="recipe-card" data-category="breakfast">
+              <article aria-labelledby="recipe-avocado-toast">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Thick sourdough toast spread with smashed avocado and crowned with a halved soft-boiled egg"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Breakfast</span>
+                  <h3 id="recipe-avocado-toast" class="recipe-card__title">
+                    Soft-Boiled Egg &amp; Avocado Toast
+                  </h3>
+                  <p class="recipe-card__description">
+                    Creamy avocado, a jammy egg, and a flick of chilli flakes
+                    on properly toasted sourdough.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT5M">5 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Cook</dt>
+                      <dd><time datetime="PT10M">10 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-template.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe for Soft-Boiled Egg and Avocado Toast"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <!-- ── 3. Roasted Tomato Soup ── -->
+            <li class="recipe-card" data-category="lunch">
+              <article aria-labelledby="recipe-tomato-soup">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="A bowl of deep red roasted tomato soup with a swirl of cream and torn fresh basil leaves"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Lunch</span>
+                  <h3 id="recipe-tomato-soup" class="recipe-card__title">
+                    Roasted Tomato &amp; Basil Soup
+                  </h3>
+                  <p class="recipe-card__description">
+                    Slow-roasted tomatoes blended into a velvety, deeply
+                    flavoured soup finished with fresh basil.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT15M">15 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Cook</dt>
+                      <dd><time datetime="PT50M">50 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-template.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe for Roasted Tomato and Basil Soup"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <!-- ── 4. Chicken Grain Bowl ── -->
+            <li class="recipe-card" data-category="lunch">
+              <article aria-labelledby="recipe-grain-bowl">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="A grain bowl with sliced grilled chicken, farro, roasted vegetables, and a tahini dressing drizzle"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Lunch</span>
+                  <h3 id="recipe-grain-bowl" class="recipe-card__title">
+                    Grilled Chicken Grain Bowl
+                  </h3>
+                  <p class="recipe-card__description">
+                    Marinated grilled chicken over nutty farro with
+                    roasted vegetables and a lemon-tahini drizzle.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT20M">20 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Cook</dt>
+                      <dd><time datetime="PT30M">30 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Medium</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-template.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe for Grilled Chicken Grain Bowl"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <!-- ── 5. Lemon Herb Roast Chicken ── -->
+            <li class="recipe-card" data-category="dinner">
+              <article aria-labelledby="recipe-roast-chicken">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Golden roasted chicken thighs garnished with fresh rosemary and lemon slices in a cast-iron skillet"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Dinner</span>
+                  <h3 id="recipe-roast-chicken" class="recipe-card__title">
+                    Lemon &amp; Herb Roast Chicken Thighs
+                  </h3>
+                  <p class="recipe-card__description">
+                    Crispy-skinned thighs slow-roasted with preserved lemon
+                    and rosemary. Reliable, impressive, and worth the wait.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT15M">15 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Cook</dt>
+                      <dd><time datetime="PT45M">45 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-template.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe for Lemon and Herb Roast Chicken Thighs"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <!-- ── 6. One-Pan Pasta Primavera ── -->
+            <li class="recipe-card" data-category="dinner">
+              <article aria-labelledby="recipe-pasta">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="A wide pan of pasta primavera with courgette ribbons, cherry tomatoes, peas, and a light parmesan sauce"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Dinner</span>
+                  <h3 id="recipe-pasta" class="recipe-card__title">
+                    One-Pan Pasta Primavera
+                  </h3>
+                  <p class="recipe-card__description">
+                    Pasta, spring vegetables, and a light parmesan sauce —
+                    all cooked together in a single pan.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT10M">10 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Cook</dt>
+                      <dd><time datetime="PT20M">20 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-template.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe for One-Pan Pasta Primavera"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <!-- ── 7. Honey Ricotta Crostini ── -->
+            <li class="recipe-card" data-category="snacks">
+              <article aria-labelledby="recipe-crostini">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Toasted baguette rounds spread with whipped ricotta, drizzled with honey, and topped with crushed walnuts"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Snacks</span>
+                  <h3 id="recipe-crostini" class="recipe-card__title">
+                    Honey Ricotta Crostini
+                  </h3>
+                  <p class="recipe-card__description">
+                    Crispy crostini with whipped ricotta, wildflower honey,
+                    and toasted walnuts. Ready in under 15 minutes.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT10M">10 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Cook</dt>
+                      <dd><time datetime="PT5M">5 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-template.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe for Honey Ricotta Crostini"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <!-- ── 8. Dark Chocolate Pots de Crème ── -->
+            <li class="recipe-card" data-category="desserts">
+              <article aria-labelledby="recipe-chocolate-pots">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Small ceramic pots of dark chocolate custard topped with fleur de sel and a rosette of whipped cream"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Desserts</span>
+                  <h3 id="recipe-chocolate-pots" class="recipe-card__title">
+                    Dark Chocolate Pots de Crème
+                  </h3>
+                  <p class="recipe-card__description">
+                    Silky, intensely chocolatey baked custard served in little
+                    pots — elegant, make-ahead, and deeply satisfying.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT20M">20 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Cook</dt>
+                      <dd><time datetime="PT35M">35 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Medium</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-template.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe for Dark Chocolate Pots de Crème"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+          </ul><!-- /.recipe-grid -->
+
+        </div><!-- /.container -->
+      </section><!-- /.recipe-browser -->
+
+    </main>
+
+    <!-- ════════════════════════════════════════
+         FOOTER (identical structure to index.html)
+    ═════════════════════════════════════════ -->
+    <footer class="site-footer">
+      <div class="site-footer__inner container">
+
+        <div class="site-footer__brand">
+          <p class="site-footer__name">Mise en Place</p>
+          <p class="site-footer__tagline">
+            Every great dish starts before the flame.
+          </p>
+        </div>
+
+        <nav aria-label="Footer navigation" class="site-footer__nav">
+          <ul role="list" class="footer-nav-list">
+            <li><a href="index.html" class="footer-nav-link">Home</a></li>
+            <li><a href="recipes.html" class="footer-nav-link">Recipes</a></li>
+            <li><a href="about.html" class="footer-nav-link">About</a></li>
+          </ul>
+        </nav>
+
+        <p class="site-footer__copyright">
+          <small>
+            &copy; <span id="footer-year"></span> Mise en Place.
+            All rights reserved.
+          </small>
+        </p>
+
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/filter.js"></script>
+  </body>
+</html>

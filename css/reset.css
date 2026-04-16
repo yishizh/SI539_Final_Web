@@ -1,0 +1,97 @@
+/*
+  Mise en Place – CSS Reset
+  Based on a modern minimal reset (Andy Bell / Josh Comeau influenced).
+  Applied before style.css.
+*/
+
+/* 1. Use border-box sizing across the board */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin and padding */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* 3. Set sensible typographic defaults on the root */
+html {
+  font-size: 100%; /* respect browser/user preferences */
+  -webkit-text-size-adjust: 100%;
+}
+
+/* 4. Improve default line-height and font rendering */
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+/* 5. Remove list styling — visual styles re-added in style.css where needed */
+ul,
+ol {
+  list-style: none;
+}
+
+/* 6. Remove default link decoration — re-added contextually */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* 7. Improve media defaults */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 8. Remove built-in form typography differences */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* 9. Avoid text overflow on long words */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+/* 10. Preserve whitespace in pre/code */
+pre,
+code {
+  font-family: monospace, monospace;
+}
+
+/* 11. Remove button default styling */
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* 12. Visually hide skip links until focused */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 0;
+  z-index: 999;
+}
+
+.skip-link:focus {
+  top: 0;
+}

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mise en Place – Cook with Intention</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ═══════════════════════════════════════════
+         HEADER
+    ════════════════════════════════════════════ -->
+    <header class="site-header">
+      <div class="site-header__inner container">
+
+        <div class="site-identity">
+          <a href="index.html" class="site-logo" aria-label="Mise en Place — return to homepage">
+            <span class="site-logo__text" aria-hidden="true">M</span>
+            <span class="site-name">Mise en Place</span>
+          </a>
+        </div>
+
+        <nav aria-label="Primary navigation">
+          <button
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            aria-label="Open navigation menu"
+          >
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+
+          <ul id="primary-nav" class="nav-list" role="list">
+            <li class="nav-list__item">
+              <a href="index.html" class="nav-link" aria-current="page">Home</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="recipes.html" class="nav-link">Recipes</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="about.html" class="nav-link">About</a>
+            </li>
+          </ul>
+        </nav>
+
+      </div>
+    </header>
+
+    <!-- ═══════════════════════════════════════════
+         MAIN
+    ════════════════════════════════════════════ -->
+    <main id="main-content">
+
+      <!-- ── 1. Hero ──────────────────────────── -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero__inner container">
+          <div class="hero__content">
+            <h1 id="hero-heading" class="hero__headline">
+              Cook with intention.
+            </h1>
+            <p class="hero__subheading">
+              Mise en place is the chef's practice of preparing everything
+              before the heat goes on. Here you'll find recipes that reward
+              that same thoughtfulness — clear steps, honest ingredients,
+              and food worth making.
+            </p>
+            <a href="recipes.html" class="btn btn--primary">
+              Browse all recipes
+            </a>
+          </div>
+
+          <div class="hero__image-wrap" aria-hidden="true">
+            <!-- Decorative background image — replaced by real photo in production -->
+            <div class="hero__image-placeholder"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── 2. Featured Recipe ───────────────── -->
+      <section class="featured-recipe" aria-labelledby="featured-heading">
+        <div class="container">
+
+          <header class="section-header">
+            <h2 id="featured-heading" class="section-header__title">
+              Featured Recipe
+            </h2>
+            <p class="section-header__subtitle">
+              This week's pick from the kitchen.
+            </p>
+          </header>
+
+          <article class="recipe-card recipe-card--featured" aria-labelledby="featured-recipe-title">
+            <figure class="recipe-card__figure">
+              <img
+                src="images/featured-lemon-herb-chicken.jpg"
+                alt="Golden roasted chicken thighs garnished with fresh rosemary and lemon slices on a cast-iron skillet"
+                width="800"
+                height="540"
+                class="recipe-card__image"
+                loading="eager"
+              />
+            </figure>
+
+            <div class="recipe-card__body">
+              <h3 id="featured-recipe-title" class="recipe-card__title">
+                Lemon &amp; Herb Roast Chicken Thighs
+              </h3>
+
+              <p class="recipe-card__description">
+                Crispy-skinned chicken thighs slow-roasted with preserved
+                lemon, fresh rosemary, and garlic. A reliable weeknight dinner
+                that tastes like you spent the whole day on it.
+              </p>
+
+              <dl class="recipe-card__meta">
+                <div class="recipe-card__meta-item">
+                  <dt>Prep time</dt>
+                  <dd><time datetime="PT15M">15 min</time></dd>
+                </div>
+                <div class="recipe-card__meta-item">
+                  <dt>Cook time</dt>
+                  <dd><time datetime="PT45M">45 min</time></dd>
+                </div>
+                <div class="recipe-card__meta-item">
+                  <dt>Serves</dt>
+                  <dd>4</dd>
+                </div>
+                <div class="recipe-card__meta-item">
+                  <dt>Difficulty</dt>
+                  <dd>Easy</dd>
+                </div>
+              </dl>
+
+              <a
+                href="recipe-template.html"
+                class="btn btn--secondary"
+                aria-label="View full recipe for Lemon &amp; Herb Roast Chicken Thighs"
+              >
+                View recipe
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ── 3. Browse by Category ────────────── -->
+      <section class="categories" aria-labelledby="categories-heading">
+        <div class="container">
+
+          <header class="section-header">
+            <h2 id="categories-heading" class="section-header__title">
+              Browse by Category
+            </h2>
+            <p class="section-header__subtitle">
+              Find exactly what you're in the mood for.
+            </p>
+          </header>
+
+          <ul class="category-grid" role="list">
+
+            <li class="category-card">
+              <a
+                href="recipes.html#breakfast"
+                class="category-card__link"
+                aria-label="Browse Breakfast recipes"
+              >
+                <span class="category-card__icon" aria-hidden="true">🍳</span>
+                <span class="category-card__label">Breakfast</span>
+              </a>
+            </li>
+
+            <li class="category-card">
+              <a
+                href="recipes.html#lunch"
+                class="category-card__link"
+                aria-label="Browse Lunch recipes"
+              >
+                <span class="category-card__icon" aria-hidden="true">🥗</span>
+                <span class="category-card__label">Lunch</span>
+              </a>
+            </li>
+
+            <li class="category-card">
+              <a
+                href="recipes.html#dinner"
+                class="category-card__link"
+                aria-label="Browse Dinner recipes"
+              >
+                <span class="category-card__icon" aria-hidden="true">🍲</span>
+                <span class="category-card__label">Dinner</span>
+              </a>
+            </li>
+
+            <li class="category-card">
+              <a
+                href="recipes.html#snacks"
+                class="category-card__link"
+                aria-label="Browse Snacks recipes"
+              >
+                <span class="category-card__icon" aria-hidden="true">🧀</span>
+                <span class="category-card__label">Snacks</span>
+              </a>
+            </li>
+
+            <li class="category-card">
+              <a
+                href="recipes.html#desserts"
+                class="category-card__link"
+                aria-label="Browse Desserts recipes"
+              >
+                <span class="category-card__icon" aria-hidden="true">🍮</span>
+                <span class="category-card__label">Desserts</span>
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ═══════════════════════════════════════════
+         FOOTER
+    ════════════════════════════════════════════ -->
+    <footer class="site-footer">
+      <div class="site-footer__inner container">
+
+        <div class="site-footer__brand">
+          <p class="site-footer__name">Mise en Place</p>
+          <p class="site-footer__tagline">
+            Every great dish starts before the flame.
+          </p>
+        </div>
+
+        <nav aria-label="Footer navigation" class="site-footer__nav">
+          <ul role="list" class="footer-nav-list">
+            <li><a href="index.html" class="footer-nav-link">Home</a></li>
+            <li><a href="recipes.html" class="footer-nav-link">Recipes</a></li>
+            <li><a href="about.html" class="footer-nav-link">About</a></li>
+          </ul>
+        </nav>
+
+        <p class="site-footer__copyright">
+          <small>
+            &copy; <span id="footer-year"></span> Mise en Place.
+            All rights reserved.
+          </small>
+        </p>
+
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
