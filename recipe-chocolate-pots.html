@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dark Chocolate Pots de Crème – Mise en Place</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="site-header__inner container">
+
+        <div class="site-identity">
+          <a href="index.html" class="site-logo" aria-label="Mise en Place — return to homepage">
+            <span class="site-logo__text" aria-hidden="true">M</span>
+            <span class="site-name">Mise en Place</span>
+          </a>
+        </div>
+
+        <nav id="main-nav" aria-label="Main navigation">
+          <button
+            class="hamburger"
+            aria-expanded="false"
+            aria-controls="main-nav"
+            aria-label="Open navigation menu"
+          >
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+
+          <ul id="primary-nav" class="nav-list" role="list">
+            <li class="nav-list__item">
+              <a href="index.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="recipes.html" class="nav-link current-page" aria-current="page">Recipes</a>
+            </li>
+          </ul>
+        </nav>
+
+      </div>
+    </header>
+
+    <main id="main-content">
+
+      <nav class="breadcrumb container" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list" role="list">
+          <li class="breadcrumb__item">
+            <a href="index.html" class="breadcrumb__link">Home</a>
+          </li>
+          <li class="breadcrumb__item">
+            <a href="recipes.html" class="breadcrumb__link">Recipes</a>
+          </li>
+          <li class="breadcrumb__item" aria-current="page">
+            Dark Chocolate Pots de Crème
+          </li>
+        </ol>
+      </nav>
+
+      <article class="recipe-detail" aria-labelledby="recipe-title">
+
+        <header class="recipe-hero">
+          <div class="recipe-hero__inner container">
+
+            <div class="recipe-hero__text">
+              <span class="recipe-card__tag">Desserts</span>
+
+              <h1 id="recipe-title" class="recipe-hero__title">
+                Dark Chocolate Pots de Crème
+              </h1>
+
+              <p class="recipe-hero__intro">
+                Silky, intensely chocolatey baked custard served in little
+                pots — elegant, make-ahead, and the kind of dessert that
+                makes guests go quiet at the first spoonful. The technique
+                is classic French: tempered yolks, slow bake in a water
+                bath, long chill. Worth every minute.
+              </p>
+
+              <dl class="recipe-stats">
+                <div class="recipe-stats__item">
+                  <dt>Prep time</dt>
+                  <dd><time datetime="PT20M">20 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Cook time</dt>
+                  <dd><time datetime="PT35M">35 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Chill time</dt>
+                  <dd><time datetime="PT4H">4 hours</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Servings</dt>
+                  <dd>6</dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Difficulty</dt>
+                  <dd>Medium</dd>
+                </div>
+              </dl>
+            </div>
+
+            <figure class="recipe-hero__figure">
+              <img
+                src="images/chocolate-pots.jpg"
+                alt="Six small ceramic pots of glossy dark chocolate custard, each topped with a soft cloud of whipped cream and a sprinkle of flaky sea salt, on a marble surface"
+                class="recipe-hero__image"
+                width="900"
+                height="600"
+                loading="eager"
+              />
+              <figcaption class="recipe-hero__caption">
+                Six little pots. Hours of joy.
+              </figcaption>
+            </figure>
+
+          </div>
+        </header>
+
+        <div class="recipe-body container">
+
+          <section
+            class="recipe-ingredients"
+            aria-labelledby="ingredients-heading"
+          >
+            <h2 id="ingredients-heading" class="recipe-section-title">
+              Ingredients
+            </h2>
+            <p class="recipe-ingredients__serves">Serves 6 — six small ramekins</p>
+
+            <ul class="ingredient-list" role="list">
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="200 grams dark chocolate, 70 percent cocoa, finely chopped"
+                  />
+                  <span class="ingredient-text">
+                    <strong>200 g (7 oz)</strong> dark chocolate
+                    (70% cocoa), finely chopped
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="360 millilitres heavy cream"
+                  />
+                  <span class="ingredient-text">
+                    <strong>360 ml (1½ cups)</strong> heavy cream
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="120 millilitres whole milk"
+                  />
+                  <span class="ingredient-text">
+                    <strong>120 ml (½ cup)</strong> whole milk
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="5 large egg yolks, at room temperature"
+                  />
+                  <span class="ingredient-text">
+                    <strong>5</strong> large egg yolks, at room temperature
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="50 grams granulated sugar"
+                  />
+                  <span class="ingredient-text">
+                    <strong>50 g (¼ cup)</strong> granulated sugar
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 teaspoon vanilla extract"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1 tsp</strong> vanilla extract
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Quarter teaspoon fine sea salt"
+                  />
+                  <span class="ingredient-text">
+                    <strong>¼ tsp</strong> fine sea salt
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Flaky sea salt, to serve"
+                  />
+                  <span class="ingredient-text">
+                    Flaky sea salt, to serve
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Lightly whipped cream, to serve"
+                  />
+                  <span class="ingredient-text">
+                    Lightly whipped cream, to serve
+                  </span>
+                </label>
+              </li>
+
+            </ul>
+          </section>
+
+          <section
+            class="recipe-instructions"
+            aria-labelledby="instructions-heading"
+          >
+            <h2 id="instructions-heading" class="recipe-section-title">
+              Instructions
+            </h2>
+
+            <ol class="step-list">
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Preheat low and slow</h3>
+                  <p>
+                    Set the oven to <strong>150 °C / 300 °F</strong>. A
+                    low temperature is non-negotiable — anything hotter
+                    and the eggs scramble before the custard sets. Boil a
+                    kettle of water for the bain-marie.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Place chocolate in a heatproof bowl</h3>
+                  <p>
+                    Put the finely chopped chocolate in a large heatproof
+                    bowl with a spout (it makes pouring easier later). Set
+                    a fine-mesh sieve over the bowl ready for straining.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Scald the cream</h3>
+                  <p>
+                    In a heavy saucepan, combine the cream and milk. Heat
+                    over medium until <strong>steaming and just beginning
+                    to bubble</strong> at the edges — about 80 °C / 175 °F.
+                    Don't boil; the proteins toughen if it actually rolls.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Whisk yolks, sugar, salt</h3>
+                  <p>
+                    While the cream heats, whisk the yolks, sugar, and
+                    fine salt in a separate bowl until pale and slightly
+                    thickened — about 60 seconds. The sugar should be
+                    fully dissolved when you rub a drop between your
+                    fingers.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Temper the yolks</h3>
+                  <p>
+                    With one hand whisking the yolks constantly, slowly
+                    pour the hot cream in a thin stream — start with just
+                    a few tablespoons, then build up. Pouring too fast
+                    here scrambles the eggs. The mixture should be smooth
+                    and pale when finished.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Pour over the chocolate</h3>
+                  <p>
+                    Tip the warm custard mixture over the chopped
+                    chocolate. Wait 60 seconds, then whisk gently from
+                    the centre outward until the chocolate is fully
+                    melted and the mixture is glossy and homogeneous.
+                    Stir in the vanilla.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Strain into ramekins</h3>
+                  <p>
+                    Pour the custard through the sieve into a measuring
+                    jug — this catches any cooked egg or unmelted
+                    chocolate flecks and gives you that signature silky
+                    surface. Divide between six 120 ml (4 oz) ramekins.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Bake in a water bath</h3>
+                  <p>
+                    Place the ramekins in a deep baking dish. Pour boiling
+                    water from the kettle into the dish until it reaches
+                    halfway up the sides of the ramekins — the bain-marie
+                    insulates the custards from direct heat. Bake for
+                    <strong>30–35 minutes</strong>.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Test for doneness</h3>
+                  <p>
+                    The custards are done when the edges are set but the
+                    centres still <strong>wobble like a soft jelly</strong>
+                    when you gently shake the ramekin. They will firm up
+                    further as they cool. Overbaked pots de crème turn
+                    grainy.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Cool, then chill</h3>
+                  <p>
+                    Lift each ramekin out of the water bath onto a wire
+                    rack. Cool to room temperature, then cover with cling
+                    film (touching the surface to prevent a skin) and
+                    refrigerate for <strong>at least 4 hours</strong>, or
+                    overnight.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Serve</h3>
+                  <p>
+                    Top each pot with a small cloud of softly whipped cream
+                    and a few flakes of sea salt. The salt is the key —
+                    it sharpens the chocolate against the cream. Serve
+                    cold, with very small spoons.
+                  </p>
+                </div>
+              </li>
+
+            </ol>
+
+            <aside class="recipe-notes" aria-labelledby="notes-heading">
+              <h2 id="notes-heading" class="recipe-section-title">
+                Notes &amp; Tips
+              </h2>
+              <ul class="notes-list" role="list">
+                <li>
+                  <strong>Chocolate quality matters most:</strong> this is
+                  a 4-ingredient dessert. Use a chocolate you'd happily
+                  eat on its own — Valrhona, Guittard, Lindt 70%. Skip
+                  baking chips, which contain stabilisers.
+                </li>
+                <li>
+                  <strong>The wobble test:</strong> if you pull them out
+                  too early they won't set properly in the fridge; too
+                  late and they crack. Aim for a centre that quivers like
+                  jelly, not water.
+                </li>
+                <li>
+                  <strong>No ramekins?</strong> Use small jam jars,
+                  espresso cups, or any small heatproof vessel — adjust
+                  bake time to 25 minutes for shallower containers.
+                </li>
+                <li>
+                  <strong>Make ahead:</strong> these keep beautifully in
+                  the fridge for up to 3 days, covered. Add the whipped
+                  cream and salt right before serving.
+                </li>
+              </ul>
+            </aside>
+
+          </section>
+
+        </div>
+
+      </article>
+
+      <aside class="related-recipes" aria-labelledby="related-heading">
+        <div class="container">
+
+          <h2 id="related-heading" class="related-recipes__title">
+            You Might Also Like
+          </h2>
+
+          <ul class="recipe-grid" role="list">
+
+            <li class="recipe-card" data-category="snacks">
+              <article aria-labelledby="related-crostini">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Toasted baguette rounds spread with whipped ricotta, drizzled with honey, and topped with crushed walnuts"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Snacks</span>
+                  <h3 id="related-crostini" class="recipe-card__title">
+                    Honey Ricotta Crostini
+                  </h3>
+                  <p class="recipe-card__description">
+                    Crispy crostini with whipped ricotta, wildflower honey,
+                    and toasted walnuts. Ready in under 15 minutes.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT10M">10 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-honey-ricotta-crostini.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Honey Ricotta Crostini"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <li class="recipe-card" data-category="dinner">
+              <article aria-labelledby="related-roast-chicken">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Golden roasted chicken thighs garnished with fresh rosemary and lemon slices in a cast-iron skillet"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Dinner</span>
+                  <h3 id="related-roast-chicken" class="recipe-card__title">
+                    Lemon &amp; Herb Roast Chicken Thighs
+                  </h3>
+                  <p class="recipe-card__description">
+                    Crispy-skinned thighs slow-roasted with preserved lemon
+                    and rosemary. Reliable and impressive.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT15M">15 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-roast-chicken.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Lemon and Herb Roast Chicken Thighs"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <li class="recipe-card" data-category="breakfast">
+              <article aria-labelledby="related-pancakes">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Stack of golden buttermilk pancakes topped with a pat of butter and a drizzle of maple syrup"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Breakfast</span>
+                  <h3 id="related-pancakes" class="recipe-card__title">
+                    Fluffy Buttermilk Pancakes
+                  </h3>
+                  <p class="recipe-card__description">
+                    Light, cloud-soft pancakes with crispy edges —
+                    the kind worth waking up early for.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT10M">10 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-buttermilk-pancakes.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Fluffy Buttermilk Pancakes"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+          </ul>
+
+        </div>
+      </aside>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner container">
+
+        <div class="site-footer__brand">
+          <p class="site-footer__name">Mise en Place</p>
+          <p class="site-footer__tagline">
+            Every great dish starts before the flame.
+          </p>
+        </div>
+
+        <nav aria-label="Footer navigation" class="site-footer__nav">
+          <ul role="list" class="footer-nav-list">
+            <li><a href="index.html" class="footer-nav-link">Home</a></li>
+            <li><a href="recipes.html" class="footer-nav-link">Recipes</a></li>
+          </ul>
+        </nav>
+
+        <p class="site-footer__copyright">
+          <small>
+            &copy; <span id="footer-year"></span> Mise en Place.
+            All rights reserved.
+          </small>
+        </p>
+
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+  </body>
+</html>

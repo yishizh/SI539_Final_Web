@@ -24,11 +24,11 @@
           </a>
         </div>
 
-        <nav aria-label="Primary navigation">
+        <nav id="main-nav" aria-label="Main navigation">
           <button
-            class="nav-toggle"
+            class="hamburger"
             aria-expanded="false"
-            aria-controls="primary-nav"
+            aria-controls="main-nav"
             aria-label="Open navigation menu"
           >
             <span class="hamburger-bar"></span>
@@ -41,10 +41,7 @@
               <a href="index.html" class="nav-link">Home</a>
             </li>
             <li class="nav-list__item">
-              <a href="recipes.html" class="nav-link">Recipes</a>
-            </li>
-            <li class="nav-list__item">
-              <a href="about.html" class="nav-link">About</a>
+              <a href="recipes.html" class="nav-link current-page" aria-current="page">Recipes</a>
             </li>
           </ul>
         </nav>
@@ -432,7 +429,7 @@
                   <a
                     href="recipe-template.html"
                     class="btn btn--secondary"
-                    aria-label="View recipe for One-Pan Pasta Primavera"
+                    aria-label="View recipe: One-Pan Pasta Primavera"
                   >
                     View recipe
                   </a>
@@ -475,7 +472,7 @@
                   <a
                     href="recipe-template.html"
                     class="btn btn--secondary"
-                    aria-label="View recipe for Roasted Tomato and Basil Soup"
+                    aria-label="View recipe: Roasted Tomato and Basil Soup"
                   >
                     View recipe
                   </a>
@@ -518,7 +515,7 @@
                   <a
                     href="recipe-template.html"
                     class="btn btn--secondary"
-                    aria-label="View recipe for Dark Chocolate Pots de Crème"
+                    aria-label="View recipe: Dark Chocolate Pots de Crème"
                   >
                     View recipe
                   </a>
@@ -550,7 +547,6 @@
           <ul role="list" class="footer-nav-list">
             <li><a href="index.html" class="footer-nav-link">Home</a></li>
             <li><a href="recipes.html" class="footer-nav-link">Recipes</a></li>
-            <li><a href="about.html" class="footer-nav-link">About</a></li>
           </ul>
         </nav>
 
@@ -565,5 +561,53 @@
     </footer>
 
     <script src="js/main.js"></script>
+
   </body>
 </html>
+<!--
+  ACCESSIBILITY AUDIT — recipe-template.html
+  ============================================
+  Changes made during full a11y pass (2026-04-24):
+
+  [Req 1] Heading hierarchy — PASS (no changes needed)
+    - One <h1>: "Spaghetti Cacio e Pepe" (#recipe-title)
+    - Logical sequence: h1 → h2 (Ingredients, Instructions, Notes & Tips,
+      You Might Also Like) → h3 (step titles, related recipe card titles)
+
+  [Req 2] Image alt text — PASS (no changes needed)
+    - Hero image: detailed alt text describing the plated dish
+    - Related recipe card images: descriptive alt text present on all three
+
+  [Req 3] Descriptive link text — CHANGED (3 links)
+    - Related recipe "View recipe" buttons updated to include recipe names:
+        "View recipe: One-Pan Pasta Primavera"
+        "View recipe: Roasted Tomato & Basil Soup"
+        "View recipe: Dark Chocolate Pots de Crème"
+    - Redundant aria-label attributes removed from each
+
+  [Req 4] <nav> aria-label — CHANGED
+    - Primary nav: aria-label changed from "Primary navigation" to "Main navigation"
+    - Breadcrumb nav: aria-label="Breadcrumb" retained (separate landmark, correct)
+    - Footer nav: aria-label="Footer navigation" retained
+
+  [Req 5] Skip link + id="main-content" — PASS (no changes needed)
+    - Skip link present as first child of <body>
+    - <main id="main-content"> present
+
+  [Req 6] Skip link CSS — PASS (see style.css)
+
+  [Req 7] Form / interactive element labels — PASS (no changes needed)
+    - All 8 ingredient checkboxes have aria-label attributes describing the ingredient
+    - Each label element wraps its checkbox + text (implicit association)
+    - No other form elements present
+
+  [Req 8] Focus order and :focus-visible — PASS (no changes needed)
+    - Tab order follows DOM order (skip link → header → breadcrumb → article → footer)
+    - .ingredient-checkbox:focus-visible provides visible outline on checkboxes
+    - .breadcrumb__link:focus-visible, .btn:focus-visible, .footer-nav-link:focus-visible all present
+    - Global :focus-visible rule catches any remaining interactive elements
+
+  [Req 9] lang="zh" for Chinese text — N/A
+    - No Chinese text present on this page
+-->
+

@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fluffy Buttermilk Pancakes – Mise en Place</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ════════════════════════════════════════
+         HEADER
+    ═════════════════════════════════════════ -->
+    <header class="site-header">
+      <div class="site-header__inner container">
+
+        <div class="site-identity">
+          <a href="index.html" class="site-logo" aria-label="Mise en Place — return to homepage">
+            <span class="site-logo__text" aria-hidden="true">M</span>
+            <span class="site-name">Mise en Place</span>
+          </a>
+        </div>
+
+        <nav id="main-nav" aria-label="Main navigation">
+          <button
+            class="hamburger"
+            aria-expanded="false"
+            aria-controls="main-nav"
+            aria-label="Open navigation menu"
+          >
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+
+          <ul id="primary-nav" class="nav-list" role="list">
+            <li class="nav-list__item">
+              <a href="index.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="recipes.html" class="nav-link current-page" aria-current="page">Recipes</a>
+            </li>
+          </ul>
+        </nav>
+
+      </div>
+    </header>
+
+    <!-- ════════════════════════════════════════
+         MAIN
+    ═════════════════════════════════════════ -->
+    <main id="main-content">
+
+      <!-- ── Breadcrumb ──────────────────────── -->
+      <nav class="breadcrumb container" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list" role="list">
+          <li class="breadcrumb__item">
+            <a href="index.html" class="breadcrumb__link">Home</a>
+          </li>
+          <li class="breadcrumb__item">
+            <a href="recipes.html" class="breadcrumb__link">Recipes</a>
+          </li>
+          <li class="breadcrumb__item" aria-current="page">
+            Fluffy Buttermilk Pancakes
+          </li>
+        </ol>
+      </nav>
+
+      <!-- ── Recipe article ─────────────────── -->
+      <article class="recipe-detail" aria-labelledby="recipe-title">
+
+        <!-- Hero -->
+        <header class="recipe-hero">
+          <div class="recipe-hero__inner container">
+
+            <div class="recipe-hero__text">
+              <span class="recipe-card__tag">Breakfast</span>
+
+              <h1 id="recipe-title" class="recipe-hero__title">
+                Fluffy Buttermilk Pancakes
+              </h1>
+
+              <p class="recipe-hero__intro">
+                Tall, cloud-soft pancakes with crispy lacy edges — the
+                kind worth waking up early for. The trick isn't the
+                buttermilk alone; it's letting the batter rest, keeping
+                the heat patient, and resisting the urge to flip more
+                than once.
+              </p>
+
+              <!-- Metadata row -->
+              <dl class="recipe-stats">
+                <div class="recipe-stats__item">
+                  <dt>Prep time</dt>
+                  <dd><time datetime="PT10M">10 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Cook time</dt>
+                  <dd><time datetime="PT20M">20 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Total time</dt>
+                  <dd><time datetime="PT30M">30 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Servings</dt>
+                  <dd>4 (about 8 pancakes)</dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Difficulty</dt>
+                  <dd>Easy</dd>
+                </div>
+              </dl>
+            </div>
+
+            <figure class="recipe-hero__figure">
+              <img
+                src="images/buttermilk-pancakes.jpg"
+                alt="A tall stack of golden buttermilk pancakes on a ceramic plate, topped with a melting pat of butter and a slow drizzle of dark amber maple syrup"
+                class="recipe-hero__image"
+                width="900"
+                height="600"
+                loading="eager"
+              />
+              <figcaption class="recipe-hero__caption">
+                Pancakes worth standing in front of a hot pan for.
+              </figcaption>
+            </figure>
+
+          </div>
+        </header>
+
+        <!-- ── Two-column body: ingredients + instructions ── -->
+        <div class="recipe-body container">
+
+          <!-- Left column: Ingredients -->
+          <section
+            class="recipe-ingredients"
+            aria-labelledby="ingredients-heading"
+          >
+            <h2 id="ingredients-heading" class="recipe-section-title">
+              Ingredients
+            </h2>
+            <p class="recipe-ingredients__serves">Makes 8 pancakes — serves 4</p>
+
+            <ul class="ingredient-list" role="list">
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="250 grams all-purpose flour"
+                  />
+                  <span class="ingredient-text">
+                    <strong>250 g (2 cups)</strong> all-purpose flour
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="2 tablespoons granulated sugar"
+                  />
+                  <span class="ingredient-text">
+                    <strong>2 tbsp</strong> granulated sugar
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="2 teaspoons baking powder"
+                  />
+                  <span class="ingredient-text">
+                    <strong>2 tsp</strong> baking powder
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 teaspoon baking soda"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1 tsp</strong> baking soda
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Half teaspoon fine sea salt"
+                  />
+                  <span class="ingredient-text">
+                    <strong>½ tsp</strong> fine sea salt
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="480 millilitres buttermilk, at room temperature"
+                  />
+                  <span class="ingredient-text">
+                    <strong>480 ml (2 cups)</strong> buttermilk,
+                    at room temperature
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="2 large eggs, at room temperature"
+                  />
+                  <span class="ingredient-text">
+                    <strong>2</strong> large eggs, at room temperature
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="60 grams unsalted butter, melted, plus extra for cooking"
+                  />
+                  <span class="ingredient-text">
+                    <strong>60 g (4 tbsp)</strong> unsalted butter, melted,
+                    plus extra for cooking
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 teaspoon vanilla extract"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1 tsp</strong> vanilla extract
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Pure maple syrup, to serve"
+                  />
+                  <span class="ingredient-text">
+                    Pure maple syrup, to serve
+                  </span>
+                </label>
+              </li>
+
+            </ul>
+          </section>
+
+          <!-- Right column: Instructions -->
+          <section
+            class="recipe-instructions"
+            aria-labelledby="instructions-heading"
+          >
+            <h2 id="instructions-heading" class="recipe-section-title">
+              Instructions
+            </h2>
+
+            <ol class="step-list">
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Whisk the dry ingredients</h3>
+                  <p>
+                    In a large bowl, whisk together the flour, sugar,
+                    baking powder, baking soda, and salt. Whisking — not
+                    just stirring — aerates the flour and distributes the
+                    leaveners evenly. Patchy baking soda makes patchy
+                    pancakes.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Combine the wet ingredients</h3>
+                  <p>
+                    In a separate jug, whisk the buttermilk, eggs, melted
+                    butter, and vanilla until smooth and uniform in colour.
+                    Room-temperature dairy and eggs blend cleanly; cold
+                    ingredients seize the butter into clumps.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Fold — don't whisk — to combine</h3>
+                  <p>
+                    Pour the wet ingredients into the dry. Using a rubber
+                    spatula, fold gently until <strong>just combined</strong>
+                    — about 10 strokes. The batter should be lumpy and
+                    streaky. Overmixing develops gluten and gives you tough,
+                    flat pancakes.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Rest the batter</h3>
+                  <p>
+                    Let the batter sit for 5–10 minutes while you heat the
+                    pan. This rest hydrates the flour, lets the leaveners
+                    activate, and produces noticeably taller pancakes.
+                    Don't skip it.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Heat the pan correctly</h3>
+                  <p>
+                    Set a non-stick or cast-iron skillet over
+                    <strong>medium-low</strong> heat. Add a small knob of
+                    butter and let it foam without browning. If the butter
+                    browns immediately, the pan is too hot — pull it off
+                    the heat for a minute.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Cook, watch the bubbles</h3>
+                  <p>
+                    Ladle ¼-cup portions of batter into the pan. Cook for
+                    2–3 minutes, until bubbles appear across the surface
+                    and the edges look set. Flip <em>once</em>. Cook the
+                    second side for another 1–2 minutes — it should be
+                    deep golden.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Serve immediately</h3>
+                  <p>
+                    Stack and serve straight away. If you must hold them,
+                    keep finished pancakes on a wire rack in a 90 °C / 200 °F
+                    oven — never stacked on a plate, where steam will turn
+                    the bottoms gummy.
+                  </p>
+                </div>
+              </li>
+
+            </ol>
+
+            <!-- Notes, inlined within the instructions column -->
+            <aside class="recipe-notes" aria-labelledby="notes-heading">
+              <h2 id="notes-heading" class="recipe-section-title">
+                Notes &amp; Tips
+              </h2>
+              <ul class="notes-list" role="list">
+                <li>
+                  <strong>No buttermilk?</strong> Stir 1 tablespoon of
+                  lemon juice or white vinegar into 240 ml of whole milk
+                  and let it sit for 10 minutes. The texture is slightly
+                  thinner but the rise is the same.
+                </li>
+                <li>
+                  <strong>The flip rule:</strong> only flip once. Pressing
+                  down with the spatula deflates the airy pockets you
+                  worked hard to create.
+                </li>
+                <li>
+                  <strong>Add-ins:</strong> sprinkle blueberries, sliced
+                  banana, or chocolate chips onto the wet side of each
+                  pancake right after pouring — never mixed into the batter.
+                </li>
+                <li>
+                  <strong>Make ahead:</strong> the dry mixture keeps for
+                  weeks in a sealed jar. Cooked pancakes freeze well
+                  between sheets of parchment for up to a month.
+                </li>
+              </ul>
+            </aside>
+
+          </section>
+
+        </div>
+
+      </article>
+
+      <!-- ── Related recipes ────────────────── -->
+      <aside class="related-recipes" aria-labelledby="related-heading">
+        <div class="container">
+
+          <h2 id="related-heading" class="related-recipes__title">
+            You Might Also Like
+          </h2>
+
+          <ul class="recipe-grid" role="list">
+
+            <li class="recipe-card" data-category="breakfast">
+              <article aria-labelledby="related-avocado-toast">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Thick sourdough toast spread with smashed avocado and crowned with a halved soft-boiled egg"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Breakfast</span>
+                  <h3 id="related-avocado-toast" class="recipe-card__title">
+                    Soft-Boiled Egg &amp; Avocado Toast
+                  </h3>
+                  <p class="recipe-card__description">
+                    Creamy avocado, a jammy egg, and a flick of chilli flakes
+                    on properly toasted sourdough.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT5M">5 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-avocado-toast.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Soft-Boiled Egg and Avocado Toast"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <li class="recipe-card" data-category="snacks">
+              <article aria-labelledby="related-crostini">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Toasted baguette rounds spread with whipped ricotta, drizzled with honey, and topped with crushed walnuts"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Snacks</span>
+                  <h3 id="related-crostini" class="recipe-card__title">
+                    Honey Ricotta Crostini
+                  </h3>
+                  <p class="recipe-card__description">
+                    Crispy crostini with whipped ricotta, wildflower honey,
+                    and toasted walnuts. Ready in under 15 minutes.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT10M">10 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-honey-ricotta-crostini.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Honey Ricotta Crostini"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <li class="recipe-card" data-category="desserts">
+              <article aria-labelledby="related-chocolate-pots">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Small ceramic pots of dark chocolate custard topped with fleur de sel and a rosette of whipped cream"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Desserts</span>
+                  <h3 id="related-chocolate-pots" class="recipe-card__title">
+                    Dark Chocolate Pots de Crème
+                  </h3>
+                  <p class="recipe-card__description">
+                    Silky, intensely chocolatey baked custard served in
+                    little pots — elegant, make-ahead, and deeply satisfying.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT20M">20 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Medium</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-chocolate-pots.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Dark Chocolate Pots de Crème"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+          </ul>
+
+        </div>
+      </aside>
+
+    </main>
+
+    <!-- ════════════════════════════════════════
+         FOOTER
+    ═════════════════════════════════════════ -->
+    <footer class="site-footer">
+      <div class="site-footer__inner container">
+
+        <div class="site-footer__brand">
+          <p class="site-footer__name">Mise en Place</p>
+          <p class="site-footer__tagline">
+            Every great dish starts before the flame.
+          </p>
+        </div>
+
+        <nav aria-label="Footer navigation" class="site-footer__nav">
+          <ul role="list" class="footer-nav-list">
+            <li><a href="index.html" class="footer-nav-link">Home</a></li>
+            <li><a href="recipes.html" class="footer-nav-link">Recipes</a></li>
+          </ul>
+        </nav>
+
+        <p class="site-footer__copyright">
+          <small>
+            &copy; <span id="footer-year"></span> Mise en Place.
+            All rights reserved.
+          </small>
+        </p>
+
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+  </body>
+</html>

@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Honey Ricotta Crostini – Mise en Place</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="site-header__inner container">
+
+        <div class="site-identity">
+          <a href="index.html" class="site-logo" aria-label="Mise en Place — return to homepage">
+            <span class="site-logo__text" aria-hidden="true">M</span>
+            <span class="site-name">Mise en Place</span>
+          </a>
+        </div>
+
+        <nav id="main-nav" aria-label="Main navigation">
+          <button
+            class="hamburger"
+            aria-expanded="false"
+            aria-controls="main-nav"
+            aria-label="Open navigation menu"
+          >
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+
+          <ul id="primary-nav" class="nav-list" role="list">
+            <li class="nav-list__item">
+              <a href="index.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="recipes.html" class="nav-link current-page" aria-current="page">Recipes</a>
+            </li>
+          </ul>
+        </nav>
+
+      </div>
+    </header>
+
+    <main id="main-content">
+
+      <nav class="breadcrumb container" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list" role="list">
+          <li class="breadcrumb__item">
+            <a href="index.html" class="breadcrumb__link">Home</a>
+          </li>
+          <li class="breadcrumb__item">
+            <a href="recipes.html" class="breadcrumb__link">Recipes</a>
+          </li>
+          <li class="breadcrumb__item" aria-current="page">
+            Honey Ricotta Crostini
+          </li>
+        </ol>
+      </nav>
+
+      <article class="recipe-detail" aria-labelledby="recipe-title">
+
+        <header class="recipe-hero">
+          <div class="recipe-hero__inner container">
+
+            <div class="recipe-hero__text">
+              <span class="recipe-card__tag">Snacks</span>
+
+              <h1 id="recipe-title" class="recipe-hero__title">
+                Honey Ricotta Crostini
+              </h1>
+
+              <p class="recipe-hero__intro">
+                Crispy crostini topped with whipped ricotta, wildflower
+                honey, and toasted walnuts. The kind of thing that feels
+                much fancier than its 15-minute reality. Three textures —
+                crunchy bread, pillowy cheese, sticky honey — and a
+                handful of fresh thyme to keep it from being too sweet.
+              </p>
+
+              <dl class="recipe-stats">
+                <div class="recipe-stats__item">
+                  <dt>Prep time</dt>
+                  <dd><time datetime="PT10M">10 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Cook time</dt>
+                  <dd><time datetime="PT5M">5 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Total time</dt>
+                  <dd><time datetime="PT15M">15 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Servings</dt>
+                  <dd>6 (12 crostini)</dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Difficulty</dt>
+                  <dd>Easy</dd>
+                </div>
+              </dl>
+            </div>
+
+            <figure class="recipe-hero__figure">
+              <img
+                src="images/honey-ricotta-crostini.jpg"
+                alt="A wooden board lined with twelve toasted baguette rounds, each spread with snowy whipped ricotta, drizzled with golden honey, and topped with crushed walnuts and tiny thyme leaves"
+                class="recipe-hero__image"
+                width="900"
+                height="600"
+                loading="eager"
+              />
+              <figcaption class="recipe-hero__caption">
+                The fastest, prettiest thing you can put on a board.
+              </figcaption>
+            </figure>
+
+          </div>
+        </header>
+
+        <div class="recipe-body container">
+
+          <section
+            class="recipe-ingredients"
+            aria-labelledby="ingredients-heading"
+          >
+            <h2 id="ingredients-heading" class="recipe-section-title">
+              Ingredients
+            </h2>
+            <p class="recipe-ingredients__serves">Makes 12 — serves 6 as a snack</p>
+
+            <ul class="ingredient-list" role="list">
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 baguette, sliced into 12 rounds about 1.5 cm thick"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1</strong> baguette, sliced into 12 rounds
+                    (about 1.5 cm / ½ inch thick)
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="3 tablespoons extra virgin olive oil"
+                  />
+                  <span class="ingredient-text">
+                    <strong>3 tbsp</strong> extra virgin olive oil
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 garlic clove, halved"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1</strong> garlic clove, halved
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="350 grams whole-milk ricotta cheese"
+                  />
+                  <span class="ingredient-text">
+                    <strong>350 g (1½ cups)</strong> whole-milk ricotta cheese
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="2 tablespoons heavy cream"
+                  />
+                  <span class="ingredient-text">
+                    <strong>2 tbsp</strong> heavy cream
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Half teaspoon lemon zest"
+                  />
+                  <span class="ingredient-text">
+                    <strong>½ tsp</strong> lemon zest, finely grated
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Pinch of flaky sea salt"
+                  />
+                  <span class="ingredient-text">
+                    Pinch of flaky sea salt, plus more to finish
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="60 grams walnuts, roughly chopped"
+                  />
+                  <span class="ingredient-text">
+                    <strong>60 g (½ cup)</strong> walnuts, roughly chopped
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="4 tablespoons wildflower honey"
+                  />
+                  <span class="ingredient-text">
+                    <strong>4 tbsp</strong> wildflower honey
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Fresh thyme leaves, to garnish"
+                  />
+                  <span class="ingredient-text">
+                    Fresh thyme leaves, to garnish
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Cracked black pepper"
+                  />
+                  <span class="ingredient-text">
+                    Cracked black pepper
+                  </span>
+                </label>
+              </li>
+
+            </ul>
+          </section>
+
+          <section
+            class="recipe-instructions"
+            aria-labelledby="instructions-heading"
+          >
+            <h2 id="instructions-heading" class="recipe-section-title">
+              Instructions
+            </h2>
+
+            <ol class="step-list">
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Preheat the oven</h3>
+                  <p>
+                    Set the oven to <strong>200 °C / 400 °F</strong> and
+                    arrange the baguette slices in a single layer on a
+                    rimmed baking tray. Don't crowd them — overlapping
+                    slices steam each other instead of crisping.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Brush and toast</h3>
+                  <p>
+                    Brush each slice generously on both sides with olive
+                    oil. Toast for 5–7 minutes, flipping once halfway
+                    through, until the bread is golden and crisp at the
+                    edges but still has a tiny bit of give in the middle.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Rub with garlic while warm</h3>
+                  <p>
+                    Pull the tray out and immediately rub each crostini
+                    once with the cut face of the garlic clove. The hot
+                    rough surface of the bread acts like a grater — you
+                    get a whisper of garlic, not a fistful.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Toast the walnuts</h3>
+                  <p>
+                    While the bread cools, toast the walnuts in a dry
+                    skillet over medium heat for 3–4 minutes, shaking the
+                    pan, until they smell nutty and the surface darkens
+                    slightly. Tip onto a plate immediately — they keep
+                    cooking in a hot pan.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Whip the ricotta</h3>
+                  <p>
+                    In a small bowl, beat the ricotta with the cream,
+                    lemon zest, and a pinch of salt using a whisk or fork
+                    for about 30 seconds. The texture should turn from
+                    grainy to <strong>silky and spreadable</strong> —
+                    almost like soft butter.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Assemble — but not too early</h3>
+                  <p>
+                    Spread a generous tablespoon of whipped ricotta onto
+                    each crostini. Don't be neat — the swooping marks make
+                    pockets for the honey to collect in. Assemble within
+                    20 minutes of serving, otherwise the bread softens.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Top, drizzle, garnish, serve</h3>
+                  <p>
+                    Sprinkle each with the toasted walnuts. Drizzle slowly
+                    with honey, letting it pool. Finish with a few thyme
+                    leaves, a few flakes of sea salt, and a single crack
+                    of black pepper across the whole tray. Serve at once.
+                  </p>
+                </div>
+              </li>
+
+            </ol>
+
+            <aside class="recipe-notes" aria-labelledby="notes-heading">
+              <h2 id="notes-heading" class="recipe-section-title">
+                Notes &amp; Tips
+              </h2>
+              <ul class="notes-list" role="list">
+                <li>
+                  <strong>Drain the ricotta:</strong> if your ricotta seems
+                  watery, let it sit in a sieve over a bowl for 15 minutes
+                  before whipping. Soggy ricotta makes soggy crostini.
+                </li>
+                <li>
+                  <strong>Honey choice:</strong> wildflower or orange
+                  blossom is best — bright and floral. Avoid dark honeys
+                  like buckwheat; they overwhelm the cheese.
+                </li>
+                <li>
+                  <strong>Variation: savoury:</strong> swap the honey for
+                  a thin slice of prosciutto and a torn fig. Same crostini,
+                  different mood.
+                </li>
+                <li>
+                  <strong>Make ahead:</strong> toast the bread up to a day
+                  in advance and store in a paper bag at room temperature.
+                  Whip the ricotta the morning of. Assemble just before
+                  guests arrive.
+                </li>
+              </ul>
+            </aside>
+
+          </section>
+
+        </div>
+
+      </article>
+
+      <aside class="related-recipes" aria-labelledby="related-heading">
+        <div class="container">
+
+          <h2 id="related-heading" class="related-recipes__title">
+            You Might Also Like
+          </h2>
+
+          <ul class="recipe-grid" role="list">
+
+            <li class="recipe-card" data-category="lunch">
+              <article aria-labelledby="related-tomato-soup">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="A bowl of deep red roasted tomato soup with a swirl of cream and torn fresh basil leaves"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Lunch</span>
+                  <h3 id="related-tomato-soup" class="recipe-card__title">
+                    Roasted Tomato &amp; Basil Soup
+                  </h3>
+                  <p class="recipe-card__description">
+                    Slow-roasted tomatoes blended into a velvety, deeply
+                    flavoured soup finished with fresh basil.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT15M">15 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-tomato-soup.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Roasted Tomato and Basil Soup"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <li class="recipe-card" data-category="dinner">
+              <article aria-labelledby="related-roast-chicken">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Golden roasted chicken thighs garnished with fresh rosemary and lemon slices in a cast-iron skillet"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Dinner</span>
+                  <h3 id="related-roast-chicken" class="recipe-card__title">
+                    Lemon &amp; Herb Roast Chicken Thighs
+                  </h3>
+                  <p class="recipe-card__description">
+                    Crispy-skinned thighs slow-roasted with preserved lemon
+                    and rosemary. Reliable and impressive.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT15M">15 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-roast-chicken.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Lemon and Herb Roast Chicken Thighs"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <li class="recipe-card" data-category="desserts">
+              <article aria-labelledby="related-chocolate-pots">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Small ceramic pots of dark chocolate custard topped with fleur de sel and a rosette of whipped cream"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Desserts</span>
+                  <h3 id="related-chocolate-pots" class="recipe-card__title">
+                    Dark Chocolate Pots de Crème
+                  </h3>
+                  <p class="recipe-card__description">
+                    Silky, intensely chocolatey baked custard served in
+                    little pots — elegant, make-ahead, and deeply satisfying.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT20M">20 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Medium</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-chocolate-pots.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Dark Chocolate Pots de Crème"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+          </ul>
+
+        </div>
+      </aside>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner container">
+
+        <div class="site-footer__brand">
+          <p class="site-footer__name">Mise en Place</p>
+          <p class="site-footer__tagline">
+            Every great dish starts before the flame.
+          </p>
+        </div>
+
+        <nav aria-label="Footer navigation" class="site-footer__nav">
+          <ul role="list" class="footer-nav-list">
+            <li><a href="index.html" class="footer-nav-link">Home</a></li>
+            <li><a href="recipes.html" class="footer-nav-link">Recipes</a></li>
+          </ul>
+        </nav>
+
+        <p class="site-footer__copyright">
+          <small>
+            &copy; <span id="footer-year"></span> Mise en Place.
+            All rights reserved.
+          </small>
+        </p>
+
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+  </body>
+</html>

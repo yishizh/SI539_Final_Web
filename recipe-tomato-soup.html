@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roasted Tomato &amp; Basil Soup – Mise en Place</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="site-header__inner container">
+
+        <div class="site-identity">
+          <a href="index.html" class="site-logo" aria-label="Mise en Place — return to homepage">
+            <span class="site-logo__text" aria-hidden="true">M</span>
+            <span class="site-name">Mise en Place</span>
+          </a>
+        </div>
+
+        <nav id="main-nav" aria-label="Main navigation">
+          <button
+            class="hamburger"
+            aria-expanded="false"
+            aria-controls="main-nav"
+            aria-label="Open navigation menu"
+          >
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+
+          <ul id="primary-nav" class="nav-list" role="list">
+            <li class="nav-list__item">
+              <a href="index.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="recipes.html" class="nav-link current-page" aria-current="page">Recipes</a>
+            </li>
+          </ul>
+        </nav>
+
+      </div>
+    </header>
+
+    <main id="main-content">
+
+      <nav class="breadcrumb container" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list" role="list">
+          <li class="breadcrumb__item">
+            <a href="index.html" class="breadcrumb__link">Home</a>
+          </li>
+          <li class="breadcrumb__item">
+            <a href="recipes.html" class="breadcrumb__link">Recipes</a>
+          </li>
+          <li class="breadcrumb__item" aria-current="page">
+            Roasted Tomato &amp; Basil Soup
+          </li>
+        </ol>
+      </nav>
+
+      <article class="recipe-detail" aria-labelledby="recipe-title">
+
+        <header class="recipe-hero">
+          <div class="recipe-hero__inner container">
+
+            <div class="recipe-hero__text">
+              <span class="recipe-card__tag">Lunch</span>
+
+              <h1 id="recipe-title" class="recipe-hero__title">
+                Roasted Tomato &amp; Basil Soup
+              </h1>
+
+              <p class="recipe-hero__intro">
+                Slow-roasted tomatoes blended into a velvety, deeply
+                flavoured soup finished with fresh basil. Roasting — not
+                simmering — is what concentrates the sugars and gives
+                this soup its smoky, almost caramelised edge. Worth doing
+                with end-of-summer tomatoes, but tastes nearly as good
+                with good-quality off-season ones too.
+              </p>
+
+              <dl class="recipe-stats">
+                <div class="recipe-stats__item">
+                  <dt>Prep time</dt>
+                  <dd><time datetime="PT15M">15 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Cook time</dt>
+                  <dd><time datetime="PT50M">50 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Total time</dt>
+                  <dd><time datetime="PT1H5M">1 hr 5 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Servings</dt>
+                  <dd>4</dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Difficulty</dt>
+                  <dd>Easy</dd>
+                </div>
+              </dl>
+            </div>
+
+            <figure class="recipe-hero__figure">
+              <img
+                src="images/tomato-soup.jpg"
+                alt="A wide ceramic bowl of deep red roasted tomato soup with a generous swirl of cream, torn fresh basil leaves, and a few drops of olive oil on the surface"
+                class="recipe-hero__image"
+                width="900"
+                height="600"
+                loading="eager"
+              />
+              <figcaption class="recipe-hero__caption">
+                Roasting is the trick. Don't simmer.
+              </figcaption>
+            </figure>
+
+          </div>
+        </header>
+
+        <div class="recipe-body container">
+
+          <section
+            class="recipe-ingredients"
+            aria-labelledby="ingredients-heading"
+          >
+            <h2 id="ingredients-heading" class="recipe-section-title">
+              Ingredients
+            </h2>
+            <p class="recipe-ingredients__serves">Serves 4 — scales easily</p>
+
+            <ul class="ingredient-list" role="list">
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1.5 kilograms ripe tomatoes, halved"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1.5 kg (3¼ lb)</strong> ripe tomatoes, halved
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 large yellow onion, quartered"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1 large</strong> yellow onion, quartered
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="6 cloves garlic, peeled"
+                  />
+                  <span class="ingredient-text">
+                    <strong>6 cloves</strong> garlic, peeled
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="3 tablespoons extra virgin olive oil"
+                  />
+                  <span class="ingredient-text">
+                    <strong>3 tbsp</strong> extra virgin olive oil
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 teaspoon fine sea salt, plus more to taste"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1 tsp</strong> fine sea salt, plus more to taste
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Half teaspoon freshly ground black pepper"
+                  />
+                  <span class="ingredient-text">
+                    <strong>½ tsp</strong> freshly ground black pepper
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 teaspoon dried oregano"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1 tsp</strong> dried oregano
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="500 millilitres low-sodium vegetable stock"
+                  />
+                  <span class="ingredient-text">
+                    <strong>500 ml (2 cups)</strong> low-sodium vegetable stock
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="30 grams fresh basil leaves, plus extra to garnish"
+                  />
+                  <span class="ingredient-text">
+                    <strong>30 g (1 packed cup)</strong> fresh basil leaves,
+                    plus extra to garnish
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="60 millilitres heavy cream, optional"
+                  />
+                  <span class="ingredient-text">
+                    <strong>60 ml (¼ cup)</strong> heavy cream <em>(optional)</em>
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 to 2 teaspoons balsamic vinegar"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1–2 tsp</strong> balsamic vinegar, to finish
+                  </span>
+                </label>
+              </li>
+
+            </ul>
+          </section>
+
+          <section
+            class="recipe-instructions"
+            aria-labelledby="instructions-heading"
+          >
+            <h2 id="instructions-heading" class="recipe-section-title">
+              Instructions
+            </h2>
+
+            <ol class="step-list">
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Preheat the oven hot</h3>
+                  <p>
+                    Set the oven to <strong>200 °C / 400 °F</strong>. A
+                    high temperature is essential — at lower heat the
+                    tomatoes simply stew and never develop the dark,
+                    concentrated edges that make this soup.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Toss everything on a tray</h3>
+                  <p>
+                    Spread the tomatoes (cut-side up), onion quarters, and
+                    whole garlic cloves on a large rimmed baking tray.
+                    Drizzle with the olive oil and sprinkle with the salt,
+                    pepper, and oregano. Toss with your hands so each
+                    piece is coated.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Roast until charred at the edges</h3>
+                  <p>
+                    Roast for 40–45 minutes, until the tomato edges are
+                    blackened, the onion is golden, and the garlic is soft
+                    and sweet. Don't pull the tray early — the dark spots
+                    are flavour, not failure.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Scrape into a blender</h3>
+                  <p>
+                    Tip everything from the tray — including the brown bits
+                    and any pooled juices — into a blender or large pot.
+                    Add the stock and most of the basil, reserving a few
+                    leaves for the garnish.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Blend until silky</h3>
+                  <p>
+                    Blend on high for at least 60 seconds — longer than
+                    you'd think — until completely smooth. If using an
+                    immersion blender, work in long passes around the pot.
+                    The longer the blend, the silkier the texture.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Strain (optional)</h3>
+                  <p>
+                    For a restaurant-style velvety finish, pass the soup
+                    through a fine sieve, pressing on the solids with a
+                    ladle. Skip this step for a more rustic, flecked soup
+                    — both are good in different ways.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Reheat and finish</h3>
+                  <p>
+                    Pour the soup back into the pot. Warm gently over low
+                    heat. Stir in the cream (if using) and the balsamic
+                    vinegar — start with 1 teaspoon and taste. The vinegar
+                    is the secret: it lifts everything without tasting
+                    sour. Adjust salt.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Serve hot</h3>
+                  <p>
+                    Ladle into warmed bowls. Top with torn basil, a few
+                    drops of olive oil, and a crack of black pepper. A
+                    grilled cheese sandwich on the side is not optional.
+                  </p>
+                </div>
+              </li>
+
+            </ol>
+
+            <aside class="recipe-notes" aria-labelledby="notes-heading">
+              <h2 id="notes-heading" class="recipe-section-title">
+                Notes &amp; Tips
+              </h2>
+              <ul class="notes-list" role="list">
+                <li>
+                  <strong>Tomato choice:</strong> Roma, San Marzano, or
+                  vine-ripened beefsteaks all work. Avoid watery hothouse
+                  tomatoes — they roast to disappointment.
+                </li>
+                <li>
+                  <strong>Off-season trick:</strong> if your tomatoes are
+                  pale, add 2 tablespoons of tomato paste to the tray
+                  before roasting. It deepens the colour and concentrates
+                  the flavour.
+                </li>
+                <li>
+                  <strong>Vegan version:</strong> skip the cream. Blend in
+                  a tablespoon of cashew butter or two tablespoons of
+                  soaked cashews for richness instead.
+                </li>
+                <li>
+                  <strong>Storage:</strong> keeps in the fridge for up to
+                  4 days, or freeze in portions for 2 months. Reheat gently
+                  — boiling will split the cream.
+                </li>
+              </ul>
+            </aside>
+
+          </section>
+
+        </div>
+
+      </article>
+
+      <aside class="related-recipes" aria-labelledby="related-heading">
+        <div class="container">
+
+          <h2 id="related-heading" class="related-recipes__title">
+            You Might Also Like
+          </h2>
+
+          <ul class="recipe-grid" role="list">
+
+            <li class="recipe-card" data-category="dinner">
+              <article aria-labelledby="related-roast-chicken">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Golden roasted chicken thighs garnished with fresh rosemary and lemon slices in a cast-iron skillet"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Dinner</span>
+                  <h3 id="related-roast-chicken" class="recipe-card__title">
+                    Lemon &amp; Herb Roast Chicken Thighs
+                  </h3>
+                  <p class="recipe-card__description">
+                    Crispy-skinned thighs slow-roasted with preserved lemon
+                    and rosemary. Reliable and impressive.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT15M">15 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-roast-chicken.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Lemon and Herb Roast Chicken Thighs"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <li class="recipe-card" data-category="snacks">
+              <article aria-labelledby="related-crostini">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Toasted baguette rounds spread with whipped ricotta, drizzled with honey, and topped with crushed walnuts"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Snacks</span>
+                  <h3 id="related-crostini" class="recipe-card__title">
+                    Honey Ricotta Crostini
+                  </h3>
+                  <p class="recipe-card__description">
+                    Crispy crostini with whipped ricotta, wildflower honey,
+                    and toasted walnuts. Ready in under 15 minutes.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT10M">10 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-honey-ricotta-crostini.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Honey Ricotta Crostini"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <li class="recipe-card" data-category="breakfast">
+              <article aria-labelledby="related-avocado-toast">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Thick sourdough toast spread with smashed avocado and crowned with a halved soft-boiled egg"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Breakfast</span>
+                  <h3 id="related-avocado-toast" class="recipe-card__title">
+                    Soft-Boiled Egg &amp; Avocado Toast
+                  </h3>
+                  <p class="recipe-card__description">
+                    Creamy avocado, a jammy egg, and a flick of chilli flakes
+                    on properly toasted sourdough.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT5M">5 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-avocado-toast.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Soft-Boiled Egg and Avocado Toast"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+          </ul>
+
+        </div>
+      </aside>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner container">
+
+        <div class="site-footer__brand">
+          <p class="site-footer__name">Mise en Place</p>
+          <p class="site-footer__tagline">
+            Every great dish starts before the flame.
+          </p>
+        </div>
+
+        <nav aria-label="Footer navigation" class="site-footer__nav">
+          <ul role="list" class="footer-nav-list">
+            <li><a href="index.html" class="footer-nav-link">Home</a></li>
+            <li><a href="recipes.html" class="footer-nav-link">Recipes</a></li>
+          </ul>
+        </nav>
+
+        <p class="site-footer__copyright">
+          <small>
+            &copy; <span id="footer-year"></span> Mise en Place.
+            All rights reserved.
+          </small>
+        </p>
+
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+  </body>
+</html>

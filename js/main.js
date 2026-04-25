@@ -156,9 +156,38 @@ function setFooterYear() {
   }
 }
 
+/* ─── Back-to-top button ────────────────────────────────────────────────── */
+
+/**
+ * Creates a fixed "back to top" button that fades in after the user scrolls
+ * past 300 px. Clicking it smoothly scrolls to the top (or instantly when
+ * prefers-reduced-motion is set).
+ */
+function initBackToTop() {
+  const btn = document.createElement('button');
+  btn.className = 'back-to-top';
+  btn.setAttribute('aria-label', 'Back to top');
+  btn.innerHTML = '&#8679;'; // ↑ upward arrow
+
+  document.body.appendChild(btn);
+
+  const THRESHOLD = 300;
+
+  window.addEventListener('scroll', () => {
+    btn.classList.toggle('is-visible', window.scrollY > THRESHOLD);
+  }, { passive: true });
+
+  btn.addEventListener('click', () => {
+    const reducedMotion =
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
+  });
+}
+
 /* ─── Init ──────────────────────────────────────────────────────────────── */
 
 document.addEventListener('DOMContentLoaded', () => {
   initNav();
   setFooterYear();
+  initBackToTop();
 });

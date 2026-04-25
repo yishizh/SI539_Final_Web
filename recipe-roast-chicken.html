@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lemon &amp; Herb Roast Chicken Thighs – Mise en Place</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ════════════════════════════════════════
+         HEADER
+    ═════════════════════════════════════════ -->
+    <header class="site-header">
+      <div class="site-header__inner container">
+
+        <div class="site-identity">
+          <a href="index.html" class="site-logo" aria-label="Mise en Place — return to homepage">
+            <span class="site-logo__text" aria-hidden="true">M</span>
+            <span class="site-name">Mise en Place</span>
+          </a>
+        </div>
+
+        <nav id="main-nav" aria-label="Main navigation">
+          <button
+            class="hamburger"
+            aria-expanded="false"
+            aria-controls="main-nav"
+            aria-label="Open navigation menu"
+          >
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+
+          <ul id="primary-nav" class="nav-list" role="list">
+            <li class="nav-list__item">
+              <a href="index.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="recipes.html" class="nav-link current-page" aria-current="page">Recipes</a>
+            </li>
+          </ul>
+        </nav>
+
+      </div>
+    </header>
+
+    <!-- ════════════════════════════════════════
+         MAIN
+    ═════════════════════════════════════════ -->
+    <main id="main-content">
+
+      <!-- ── Breadcrumb ──────────────────────── -->
+      <nav class="breadcrumb container" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list" role="list">
+          <li class="breadcrumb__item">
+            <a href="index.html" class="breadcrumb__link">Home</a>
+          </li>
+          <li class="breadcrumb__item">
+            <a href="recipes.html" class="breadcrumb__link">Recipes</a>
+          </li>
+          <li class="breadcrumb__item" aria-current="page">
+            Lemon &amp; Herb Roast Chicken Thighs
+          </li>
+        </ol>
+      </nav>
+
+      <!-- ── Recipe article ─────────────────── -->
+      <article class="recipe-detail" aria-labelledby="recipe-title">
+
+        <!-- Hero -->
+        <header class="recipe-hero">
+          <div class="recipe-hero__inner container">
+
+            <div class="recipe-hero__text">
+              <span class="recipe-card__tag">Dinner</span>
+
+              <h1 id="recipe-title" class="recipe-hero__title">
+                Lemon &amp; Herb Roast Chicken Thighs
+              </h1>
+
+              <p class="recipe-hero__intro">
+                Crispy-skinned chicken thighs slow-roasted with preserved
+                lemon, fresh rosemary, and garlic. The kind of weeknight
+                dinner that tastes like you spent the whole day on it —
+                even though most of the work is done before the bird ever
+                hits the oven.
+              </p>
+
+              <!-- Metadata row -->
+              <dl class="recipe-stats">
+                <div class="recipe-stats__item">
+                  <dt>Prep time</dt>
+                  <dd><time datetime="PT15M">15 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Cook time</dt>
+                  <dd><time datetime="PT45M">45 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Total time</dt>
+                  <dd><time datetime="PT1H">1 hour</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Servings</dt>
+                  <dd>4</dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Difficulty</dt>
+                  <dd>Easy</dd>
+                </div>
+              </dl>
+            </div>
+
+            <figure class="recipe-hero__figure">
+              <img
+                src="images/roast-chicken.jpg"
+                alt="Eight golden roasted chicken thighs in a cast-iron skillet, glistening with pan juices and surrounded by lemon slices, fresh rosemary, and garlic cloves"
+                class="recipe-hero__image"
+                width="900"
+                height="600"
+                loading="eager"
+              />
+              <figcaption class="recipe-hero__caption">
+                The kind of dinner that fills the kitchen with rosemary and lemon.
+              </figcaption>
+            </figure>
+
+          </div>
+        </header>
+
+        <!-- ── Two-column body: ingredients + instructions ── -->
+        <div class="recipe-body container">
+
+          <!-- Left column: Ingredients -->
+          <section
+            class="recipe-ingredients"
+            aria-labelledby="ingredients-heading"
+          >
+            <h2 id="ingredients-heading" class="recipe-section-title">
+              Ingredients
+            </h2>
+            <p class="recipe-ingredients__serves">Serves 4 — scale as needed</p>
+
+            <ul class="ingredient-list" role="list">
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="8 bone-in, skin-on chicken thighs, about 1.2 kg total"
+                  />
+                  <span class="ingredient-text">
+                    <strong>8</strong> bone-in, skin-on chicken thighs (about 1.2 kg / 2.5 lb total)
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="2 tablespoons extra virgin olive oil"
+                  />
+                  <span class="ingredient-text">
+                    <strong>2 tbsp</strong> extra virgin olive oil
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 preserved lemon, finely chopped, or zest of 2 fresh lemons"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1</strong> preserved lemon, finely chopped
+                    (or zest of 2 fresh lemons)
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="4 cloves garlic, minced"
+                  />
+                  <span class="ingredient-text">
+                    <strong>4 cloves</strong> garlic, minced
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="2 tablespoons fresh rosemary, finely chopped"
+                  />
+                  <span class="ingredient-text">
+                    <strong>2 tbsp</strong> fresh rosemary, finely chopped
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 tablespoon fresh thyme leaves"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1 tbsp</strong> fresh thyme leaves
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 teaspoon smoked paprika"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1 tsp</strong> smoked paprika
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 and a half teaspoons fine sea salt"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1½ tsp</strong> fine sea salt
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Half teaspoon freshly ground black pepper"
+                  />
+                  <span class="ingredient-text">
+                    <strong>½ tsp</strong> freshly ground black pepper
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 lemon, sliced into thin rounds"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1</strong> lemon, sliced into thin rounds
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="240 millilitres low-sodium chicken stock"
+                  />
+                  <span class="ingredient-text">
+                    <strong>240 ml (1 cup)</strong> low-sodium chicken stock
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="60 millilitres dry white wine, optional"
+                  />
+                  <span class="ingredient-text">
+                    <strong>60 ml (¼ cup)</strong> dry white wine (optional)
+                  </span>
+                </label>
+              </li>
+
+            </ul>
+          </section>
+
+          <!-- Right column: Instructions -->
+          <section
+            class="recipe-instructions"
+            aria-labelledby="instructions-heading"
+          >
+            <h2 id="instructions-heading" class="recipe-section-title">
+              Instructions
+            </h2>
+
+            <ol class="step-list">
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Pat the chicken bone-dry</h3>
+                  <p>
+                    Take the thighs out of the fridge 30 minutes before cooking.
+                    Pat each piece thoroughly dry with paper towels — this is
+                    the single most important step for crispy skin. Wet skin
+                    steams; dry skin browns.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Build the herb paste</h3>
+                  <p>
+                    In a small bowl, combine the olive oil, preserved lemon,
+                    garlic, rosemary, thyme, paprika, salt, and pepper. Stir
+                    into a loose paste. Loosen the skin from the meat with
+                    your fingers and rub the paste both <strong>under and
+                    over</strong> the skin of each thigh.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Sear skin-side down</h3>
+                  <p>
+                    Heat a large oven-safe cast-iron skillet over
+                    medium-high. Place the thighs skin-side down and leave
+                    them alone for 6–8 minutes — no peeking, no shuffling.
+                    The skin will release from the pan when it's properly
+                    crisp. Don't force it.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Add lemon, stock, and wine</h3>
+                  <p>
+                    Flip the thighs. Tuck the lemon slices and any remaining
+                    garlic between them. Pour the stock and wine into the
+                    skillet (avoid the skin so it stays crisp). The liquid
+                    should come about a third of the way up the thighs —
+                    not over them.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Roast until deeply golden</h3>
+                  <p>
+                    Transfer the skillet to a 200 °C / 400 °F oven and roast
+                    for 30 minutes, until the internal temperature at the
+                    thickest part reads <strong>74 °C (165 °F)</strong> and
+                    the skin is mahogany-dark and crackling.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Rest, then serve in the pan</h3>
+                  <p>
+                    Let the thighs rest in the skillet for 5 minutes — the
+                    juices redistribute and the pan sauce thickens slightly.
+                    Serve straight from the pan with crusty bread, mashed
+                    potatoes, or a sharply dressed green salad to cut the
+                    richness.
+                  </p>
+                </div>
+              </li>
+
+            </ol>
+
+            <!-- Notes, inlined within the instructions column -->
+            <aside class="recipe-notes" aria-labelledby="notes-heading">
+              <h2 id="notes-heading" class="recipe-section-title">
+                Notes &amp; Tips
+              </h2>
+              <ul class="notes-list" role="list">
+                <li>
+                  <strong>Bone-in, skin-on only:</strong> boneless thighs
+                  cook faster and cheaper but you lose the rendered fat and
+                  the crackling skin that make this dish.
+                </li>
+                <li>
+                  <strong>Preserved lemon vs. fresh:</strong> preserved
+                  lemon adds a fermented, slightly funky depth that fresh
+                  zest can't match. If you can find a jar, use it.
+                </li>
+                <li>
+                  <strong>Skip the wine?</strong> Replace it with an extra
+                  60 ml of stock and a teaspoon of lemon juice for brightness.
+                </li>
+                <li>
+                  <strong>Leftovers:</strong> shred the cold meat into
+                  grain bowls, sandwiches, or a simple pasta with the
+                  reduced pan juices and a handful of olives.
+                </li>
+              </ul>
+            </aside>
+
+          </section>
+
+        </div>
+
+      </article>
+
+      <!-- ── Related recipes ────────────────── -->
+      <aside class="related-recipes" aria-labelledby="related-heading">
+        <div class="container">
+
+          <h2 id="related-heading" class="related-recipes__title">
+            You Might Also Like
+          </h2>
+
+          <ul class="recipe-grid" role="list">
+
+            <li class="recipe-card" data-category="lunch">
+              <article aria-labelledby="related-tomato-soup">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="A bowl of deep red roasted tomato soup with a swirl of cream and torn fresh basil leaves"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Lunch</span>
+                  <h3 id="related-tomato-soup" class="recipe-card__title">
+                    Roasted Tomato &amp; Basil Soup
+                  </h3>
+                  <p class="recipe-card__description">
+                    Slow-roasted tomatoes blended into a velvety, deeply
+                    flavoured soup finished with fresh basil.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT15M">15 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-tomato-soup.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Roasted Tomato and Basil Soup"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <li class="recipe-card" data-category="snacks">
+              <article aria-labelledby="related-crostini">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Toasted baguette rounds spread with whipped ricotta, drizzled with honey, and topped with crushed walnuts"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Snacks</span>
+                  <h3 id="related-crostini" class="recipe-card__title">
+                    Honey Ricotta Crostini
+                  </h3>
+                  <p class="recipe-card__description">
+                    Crispy crostini with whipped ricotta, wildflower honey,
+                    and toasted walnuts. Ready in under 15 minutes.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT10M">10 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-honey-ricotta-crostini.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Honey Ricotta Crostini"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <li class="recipe-card" data-category="desserts">
+              <article aria-labelledby="related-chocolate-pots">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Small ceramic pots of dark chocolate custard topped with fleur de sel and a rosette of whipped cream"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Desserts</span>
+                  <h3 id="related-chocolate-pots" class="recipe-card__title">
+                    Dark Chocolate Pots de Crème
+                  </h3>
+                  <p class="recipe-card__description">
+                    Silky, intensely chocolatey baked custard served in
+                    little pots — elegant, make-ahead, and deeply satisfying.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT20M">20 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Medium</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-chocolate-pots.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Dark Chocolate Pots de Crème"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+          </ul>
+
+        </div>
+      </aside>
+
+    </main>
+
+    <!-- ════════════════════════════════════════
+         FOOTER
+    ═════════════════════════════════════════ -->
+    <footer class="site-footer">
+      <div class="site-footer__inner container">
+
+        <div class="site-footer__brand">
+          <p class="site-footer__name">Mise en Place</p>
+          <p class="site-footer__tagline">
+            Every great dish starts before the flame.
+          </p>
+        </div>
+
+        <nav aria-label="Footer navigation" class="site-footer__nav">
+          <ul role="list" class="footer-nav-list">
+            <li><a href="index.html" class="footer-nav-link">Home</a></li>
+            <li><a href="recipes.html" class="footer-nav-link">Recipes</a></li>
+          </ul>
+        </nav>
+
+        <p class="site-footer__copyright">
+          <small>
+            &copy; <span id="footer-year"></span> Mise en Place.
+            All rights reserved.
+          </small>
+        </p>
+
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+  </body>
+</html>

@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Soft-Boiled Egg &amp; Avocado Toast – Mise en Place</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ════════════════════════════════════════
+         HEADER
+    ═════════════════════════════════════════ -->
+    <header class="site-header">
+      <div class="site-header__inner container">
+
+        <div class="site-identity">
+          <a href="index.html" class="site-logo" aria-label="Mise en Place — return to homepage">
+            <span class="site-logo__text" aria-hidden="true">M</span>
+            <span class="site-name">Mise en Place</span>
+          </a>
+        </div>
+
+        <nav id="main-nav" aria-label="Main navigation">
+          <button
+            class="hamburger"
+            aria-expanded="false"
+            aria-controls="main-nav"
+            aria-label="Open navigation menu"
+          >
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+
+          <ul id="primary-nav" class="nav-list" role="list">
+            <li class="nav-list__item">
+              <a href="index.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-list__item">
+              <a href="recipes.html" class="nav-link current-page" aria-current="page">Recipes</a>
+            </li>
+          </ul>
+        </nav>
+
+      </div>
+    </header>
+
+    <main id="main-content">
+
+      <nav class="breadcrumb container" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list" role="list">
+          <li class="breadcrumb__item">
+            <a href="index.html" class="breadcrumb__link">Home</a>
+          </li>
+          <li class="breadcrumb__item">
+            <a href="recipes.html" class="breadcrumb__link">Recipes</a>
+          </li>
+          <li class="breadcrumb__item" aria-current="page">
+            Soft-Boiled Egg &amp; Avocado Toast
+          </li>
+        </ol>
+      </nav>
+
+      <article class="recipe-detail" aria-labelledby="recipe-title">
+
+        <header class="recipe-hero">
+          <div class="recipe-hero__inner container">
+
+            <div class="recipe-hero__text">
+              <span class="recipe-card__tag">Breakfast</span>
+
+              <h1 id="recipe-title" class="recipe-hero__title">
+                Soft-Boiled Egg &amp; Avocado Toast
+              </h1>
+
+              <p class="recipe-hero__intro">
+                Creamy mashed avocado, a jammy soft-boiled egg, and a flick
+                of chilli flakes on properly toasted sourdough. The whole
+                thing comes together in 15 minutes — most of which you spend
+                waiting for the eggs to cool. Use the best bread you can
+                find. It matters more than anything else here.
+              </p>
+
+              <dl class="recipe-stats">
+                <div class="recipe-stats__item">
+                  <dt>Prep time</dt>
+                  <dd><time datetime="PT5M">5 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Cook time</dt>
+                  <dd><time datetime="PT10M">10 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Total time</dt>
+                  <dd><time datetime="PT15M">15 min</time></dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Servings</dt>
+                  <dd>2</dd>
+                </div>
+                <div class="recipe-stats__item">
+                  <dt>Difficulty</dt>
+                  <dd>Easy</dd>
+                </div>
+              </dl>
+            </div>
+
+            <figure class="recipe-hero__figure">
+              <img
+                src="images/avocado-toast.jpg"
+                alt="Two thick slices of charred sourdough piled with smashed avocado, each topped with a halved soft-boiled egg whose orange yolk is just beginning to drip down the side"
+                class="recipe-hero__image"
+                width="900"
+                height="600"
+                loading="eager"
+              />
+              <figcaption class="recipe-hero__caption">
+                The breakfast plate that started a decade of imitators.
+              </figcaption>
+            </figure>
+
+          </div>
+        </header>
+
+        <div class="recipe-body container">
+
+          <section
+            class="recipe-ingredients"
+            aria-labelledby="ingredients-heading"
+          >
+            <h2 id="ingredients-heading" class="recipe-section-title">
+              Ingredients
+            </h2>
+            <p class="recipe-ingredients__serves">Serves 2 — easily doubled</p>
+
+            <ul class="ingredient-list" role="list">
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="2 thick slices of good sourdough bread"
+                  />
+                  <span class="ingredient-text">
+                    <strong>2</strong> thick slices of good sourdough bread
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="2 large eggs, fridge cold"
+                  />
+                  <span class="ingredient-text">
+                    <strong>2</strong> large eggs, fridge cold
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 ripe Hass avocado"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1</strong> ripe Hass avocado
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 teaspoon fresh lemon juice"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1 tsp</strong> fresh lemon juice
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="1 small garlic clove, halved"
+                  />
+                  <span class="ingredient-text">
+                    <strong>1 small</strong> garlic clove, halved
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Flaky sea salt, to taste"
+                  />
+                  <span class="ingredient-text">
+                    Flaky sea salt, to taste
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Quarter teaspoon red pepper flakes, or to taste"
+                  />
+                  <span class="ingredient-text">
+                    <strong>¼ tsp</strong> red pepper flakes, or to taste
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Extra virgin olive oil, to drizzle"
+                  />
+                  <span class="ingredient-text">
+                    Extra virgin olive oil, to drizzle
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Cracked black pepper"
+                  />
+                  <span class="ingredient-text">
+                    Cracked black pepper
+                  </span>
+                </label>
+              </li>
+
+              <li class="ingredient-item">
+                <label class="ingredient-label">
+                  <input
+                    type="checkbox"
+                    class="ingredient-checkbox"
+                    aria-label="Optional: micro greens or toasted sesame seeds"
+                  />
+                  <span class="ingredient-text">
+                    <em>Optional:</em> micro greens or toasted sesame seeds
+                  </span>
+                </label>
+              </li>
+
+            </ul>
+          </section>
+
+          <section
+            class="recipe-instructions"
+            aria-labelledby="instructions-heading"
+          >
+            <h2 id="instructions-heading" class="recipe-section-title">
+              Instructions
+            </h2>
+
+            <ol class="step-list">
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Bring water to a steady boil</h3>
+                  <p>
+                    Fill a small saucepan with enough water to cover the
+                    eggs by about 2 cm. Bring to a rolling boil over high
+                    heat, then reduce to a brisk simmer — you want
+                    movement, not a violent boil that cracks the shells.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Lower the eggs in carefully</h3>
+                  <p>
+                    Use a slotted spoon to lower the cold eggs straight
+                    from the fridge into the simmering water. Set a timer
+                    for <strong>6 minutes 30 seconds</strong> for jammy yolks.
+                    Adjust ±30 seconds for runnier or firmer.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Shock in ice water</h3>
+                  <p>
+                    The moment the timer goes, transfer the eggs straight
+                    to a bowl of ice water. This stops the cooking and
+                    contracts the egg from the shell, making them peel
+                    cleanly. Let them cool for 2 minutes.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Toast the bread, hard</h3>
+                  <p>
+                    While the eggs cool, toast the sourdough until the edges
+                    are properly dark and crisp — under-toasted bread will
+                    go soggy under the avocado. A few seconds in a dry
+                    skillet over high heat works better than most toasters.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Rub with garlic</h3>
+                  <p>
+                    Take the warm toast and <strong>rub one side</strong>
+                    with the cut face of the garlic clove. The hot, rough
+                    surface of the bread shaves off just enough garlic to
+                    perfume the slice — far gentler than mincing it in.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Mash the avocado</h3>
+                  <p>
+                    Halve the avocado, scoop the flesh into a small bowl.
+                    Add the lemon juice and a generous pinch of flaky salt.
+                    Mash with a fork — leave it chunky, not pureed. Texture
+                    is the whole point.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Peel and halve the eggs</h3>
+                  <p>
+                    Tap a cooled egg gently on the counter to crack it all
+                    over, then roll it between your palms. Peel under
+                    running water if it resists. Halve lengthways with a
+                    sharp knife, wiping the blade between cuts.
+                  </p>
+                </div>
+              </li>
+
+              <li class="step-item">
+                <div class="step-content">
+                  <h3 class="step-title">Build and serve</h3>
+                  <p>
+                    Pile a generous portion of avocado onto each piece of
+                    toast. Settle two egg halves on top, cut-side up. Finish
+                    with chilli flakes, a slow drizzle of olive oil, more
+                    flaky salt, and a few cracks of pepper. Eat immediately,
+                    while everything is still warm.
+                  </p>
+                </div>
+              </li>
+
+            </ol>
+
+            <aside class="recipe-notes" aria-labelledby="notes-heading">
+              <h2 id="notes-heading" class="recipe-section-title">
+                Notes &amp; Tips
+              </h2>
+              <ul class="notes-list" role="list">
+                <li>
+                  <strong>Egg timing chart:</strong> 6 min = very runny,
+                  6:30 = jammy, 7:30 = soft set, 9 min = fully set yolk.
+                  Always start from cold eggs and a simmering pot.
+                </li>
+                <li>
+                  <strong>Avocado test:</strong> a ripe Hass yields gently
+                  under thumb pressure near the stem. Rock-hard ones won't
+                  ripen in time; mushy ones already turned. Buy two.
+                </li>
+                <li>
+                  <strong>Bread matters most:</strong> a real, chewy
+                  sourdough beats a fluffy white bread every time. The acid
+                  in the crumb pairs naturally with the avocado.
+                </li>
+                <li>
+                  <strong>Upgrade ideas:</strong> a smear of labneh or
+                  ricotta under the avocado, a drizzle of chilli crisp
+                  on top, or a few thin radish slices for crunch.
+                </li>
+              </ul>
+            </aside>
+
+          </section>
+
+        </div>
+
+      </article>
+
+      <aside class="related-recipes" aria-labelledby="related-heading">
+        <div class="container">
+
+          <h2 id="related-heading" class="related-recipes__title">
+            You Might Also Like
+          </h2>
+
+          <ul class="recipe-grid" role="list">
+
+            <li class="recipe-card" data-category="breakfast">
+              <article aria-labelledby="related-pancakes">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Stack of golden buttermilk pancakes topped with a pat of butter and a drizzle of maple syrup"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Breakfast</span>
+                  <h3 id="related-pancakes" class="recipe-card__title">
+                    Fluffy Buttermilk Pancakes
+                  </h3>
+                  <p class="recipe-card__description">
+                    Light, cloud-soft pancakes with crispy edges —
+                    the kind worth waking up early for.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT10M">10 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-buttermilk-pancakes.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Fluffy Buttermilk Pancakes"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <li class="recipe-card" data-category="lunch">
+              <article aria-labelledby="related-tomato-soup">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="A bowl of deep red roasted tomato soup with a swirl of cream and torn fresh basil leaves"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Lunch</span>
+                  <h3 id="related-tomato-soup" class="recipe-card__title">
+                    Roasted Tomato &amp; Basil Soup
+                  </h3>
+                  <p class="recipe-card__description">
+                    Slow-roasted tomatoes blended into a velvety, deeply
+                    flavoured soup finished with fresh basil.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT15M">15 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-tomato-soup.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Roasted Tomato and Basil Soup"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+            <li class="recipe-card" data-category="snacks">
+              <article aria-labelledby="related-crostini">
+                <figure class="recipe-card__figure">
+                  <img
+                    src="images/placeholder.jpg"
+                    alt="Toasted baguette rounds spread with whipped ricotta, drizzled with honey, and topped with crushed walnuts"
+                    class="recipe-card__image"
+                    width="400"
+                    height="300"
+                    loading="lazy"
+                  />
+                </figure>
+                <div class="recipe-card__body">
+                  <span class="recipe-card__tag">Snacks</span>
+                  <h3 id="related-crostini" class="recipe-card__title">
+                    Honey Ricotta Crostini
+                  </h3>
+                  <p class="recipe-card__description">
+                    Crispy crostini with whipped ricotta, wildflower honey,
+                    and toasted walnuts. Ready in under 15 minutes.
+                  </p>
+                  <dl class="recipe-card__meta">
+                    <div class="recipe-card__meta-item">
+                      <dt>Prep</dt>
+                      <dd><time datetime="PT10M">10 min</time></dd>
+                    </div>
+                    <div class="recipe-card__meta-item">
+                      <dt>Difficulty</dt>
+                      <dd>Easy</dd>
+                    </div>
+                  </dl>
+                  <a
+                    href="recipe-honey-ricotta-crostini.html"
+                    class="btn btn--secondary"
+                    aria-label="View recipe: Honey Ricotta Crostini"
+                  >
+                    View recipe
+                  </a>
+                </div>
+              </article>
+            </li>
+
+          </ul>
+
+        </div>
+      </aside>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner container">
+
+        <div class="site-footer__brand">
+          <p class="site-footer__name">Mise en Place</p>
+          <p class="site-footer__tagline">
+            Every great dish starts before the flame.
+          </p>
+        </div>
+
+        <nav aria-label="Footer navigation" class="site-footer__nav">
+          <ul role="list" class="footer-nav-list">
+            <li><a href="index.html" class="footer-nav-link">Home</a></li>
+            <li><a href="recipes.html" class="footer-nav-link">Recipes</a></li>
+          </ul>
+        </nav>
+
+        <p class="site-footer__copyright">
+          <small>
+            &copy; <span id="footer-year"></span> Mise en Place.
+            All rights reserved.
+          </small>
+        </p>
+
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+  </body>
+</html>

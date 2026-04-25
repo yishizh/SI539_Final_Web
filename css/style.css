@@ -261,13 +261,13 @@ h6 {
    ───────────────────────────────────────────── */
 /*
   Mobile-first strategy:
-    - .nav-list is hidden until JS adds .is-open
-    - .nav-toggle (hamburger) is visible
-    - At ≥ 48 rem the list is always visible; toggle is hidden
+    - .nav-list is hidden until JS adds .nav-open to <nav>
+    - .hamburger button is visible
+    - At ≥ 48 rem the list is always visible; hamburger is hidden
 */
 
 /* ── Hamburger button ── */
-.nav-toggle {
+.hamburger {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -278,7 +278,7 @@ h6 {
   transition: background-color var(--transition-base);
 }
 
-.nav-toggle:hover {
+.hamburger:hover {
   background-color: var(--color-surface);
 }
 
@@ -293,7 +293,7 @@ h6 {
 
 /* ── Nav list — hidden by default on mobile ── */
 .nav-list {
-  /* Visually hidden until .is-open; positioned below the header */
+  /* Visually hidden until nav.nav-open is set; positioned below the header */
   display: none;
   position: absolute;
   top: 100%;         /* flush with the bottom of .site-header */
@@ -307,8 +307,21 @@ h6 {
   box-shadow: var(--shadow-md);
 }
 
-.nav-list.is-open {
+nav.nav-open .nav-list {
   display: flex;
+}
+
+/* Hamburger → X when nav is open */
+nav.nav-open .hamburger-bar:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+nav.nav-open .hamburger-bar:nth-child(2) {
+  opacity: 0;
+}
+
+nav.nav-open .hamburger-bar:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
 }
 
 /* ── Nav links ── */
@@ -327,8 +340,9 @@ h6 {
   color: var(--color-sage);
 }
 
-/* Active page indicator */
-.nav-link[aria-current="page"] {
+/* Active page indicator — attribute (a11y) and class (styling) are kept in sync */
+.nav-link[aria-current="page"],
+.nav-link.current-page {
   color: var(--color-sage);
   font-weight: var(--font-weight-bold);
 }
@@ -385,6 +399,7 @@ h6 {
 
 /* Primary — filled sage */
 .btn--primary {
+  padding: 15px 20px 15px 20px;
   background-color: var(--color-sage);
   color: var(--color-surface-white);
   border: 2px solid var(--color-sage);
@@ -403,6 +418,8 @@ h6 {
 
 /* Secondary — outlined sage */
 .btn--secondary {
+  margin-top: 20px;
+  line-height: 35px;
   background-color: transparent;
   color: var(--color-sage);
   border: 2px solid var(--color-sage);
@@ -453,6 +470,16 @@ h6 {
   border-radius: var(--radius-lg);
 }
 
+/* Real hero image — same shape as the placeholder it replaces */
+.hero__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  border-radius: var(--radius-lg);
+  display: block;
+}
+
 .hero__headline {
   /* Mobile: largest defined token; bumped at wider breakpoints */
   font-size: var(--text-3xl);
@@ -473,6 +500,22 @@ h6 {
 /* CTA sits below the subheading with a little extra space */
 .hero__content .btn {
   margin-top: var(--space-lg);
+}
+
+/* ── Hero fade-in on page load ── */
+@keyframes hero-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(var(--space-lg));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero__content {
+  animation: hero-fade-in var(--transition-slow) both;
 }
 
 /* ── Featured recipe section ───────────────── */
@@ -595,16 +638,17 @@ h6 {
 
 /* ── Base card ── */
 .recipe-card {
+  position: relative;       /* containing block for the stretched-link overlay */
   display: flex;
   flex-direction: column;   /* stacks figure above body */
   background-color: var(--color-surface);
   border-radius: var(--radius-lg);
-  overflow: hidden;         /* clips image corners to card radius */
+  overflow: hidden;         /* clips image corners and the overlay to card shape */
   box-shadow: var(--shadow-md);
   transition: transform var(--transition-base), box-shadow var(--transition-base);
 }
 
-/* Subtle lift on hover — applies to both grid cards and featured card */
+/* Lift + deeper shadow on hover */
 .recipe-card:hover {
   transform: translateY(-3px);
   box-shadow: var(--shadow-lg);
@@ -618,6 +662,26 @@ h6 {
   .recipe-card:hover {
     transform: none;
   }
+}
+
+/* ── Stretched-link: whole card is the click target ── */
+/*
+  The ::after pseudo-element is absolutely positioned to fill .recipe-card
+  (its nearest positioned ancestor). This makes every pixel of the card
+  clickable without wrapping the entire card in an <a>.
+  Scoped to non-featured grid cards; featured card keeps its own CTA behaviour.
+*/
+.recipe-card:not(.recipe-card--featured) .recipe-card__body .btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+/* Turn the View recipe button sage-green when hovering anywhere on the card */
+.recipe-card:not(.recipe-card--featured):hover .recipe-card__body .btn {
+  background-color: var(--color-sage);
+  color: var(--color-surface-white);
+  border-color: var(--color-sage);
 }
 
 /* ── Grid context: article inside <li> must stretch full height ── */
@@ -651,6 +715,13 @@ h6 {
 .recipe-card--featured .recipe-card__image {
   aspect-ratio: unset;
   height: 16rem;
+}
+
+/* On tablet+ the card is horizontal — figure stretches to full card height,
+   image fills the figure and crops to fit so its bottom edge aligns with the
+   bottom of the body column (where the View recipe button sits). */
+.recipe-card--featured .recipe-card__figure {
+  align-self: stretch;
 }
 
 /* ── Category tag (grid cards) ── */
@@ -725,11 +796,10 @@ h6 {
   color: var(--color-text);
 }
 
-/* CTA pushed to the bottom by margin-top: auto */
+/* CTA: 20px gap from meta, full card width */
 .recipe-card__body .btn {
-  align-self: flex-start;
-  margin-top: auto;
-  padding-top: var(--space-xl);  /* breathing room above the button */
+  align-self: stretch;
+  margin-top: 20px;
 }
 
 
@@ -1259,7 +1329,8 @@ h6 {
 /* ─────────────────────────────────────────────
    16. Utility classes
    ───────────────────────────────────────────── */
-.visually-hidden {
+.visually-hidden,
+.sr-only {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -1272,8 +1343,59 @@ h6 {
 }
 
 /* Hides filter cards without removing them from the DOM */
-.is-hidden {
+.is-hidden,
+.hidden {
   display: none;
+}
+
+/* ── Back-to-top button ── */
+/*
+  Created by JS; floats in the bottom-right corner.
+  Hidden via opacity + visibility (not display:none) so the
+  fade-in transition plays correctly when .is-visible is toggled.
+*/
+.back-to-top {
+  position: fixed;
+  bottom: var(--space-xl);
+  right: var(--space-xl);
+  z-index: 40;
+  width: 3rem;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-sage);
+  color: var(--color-surface-white);
+  border-radius: var(--radius-full);
+  font-size: var(--text-xl);
+  line-height: 1;
+  box-shadow: var(--shadow-md);
+  /* Start hidden; .is-visible fades it in */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(var(--space-sm));
+  transition:
+    opacity var(--transition-base),
+    visibility var(--transition-base),
+    transform var(--transition-base),
+    background-color var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background-color: var(--color-text);
+  box-shadow: var(--shadow-lg);
+}
+
+.back-to-top:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 3px;
 }
 
 
@@ -1282,34 +1404,38 @@ h6 {
    ───────────────────────────────────────────── */
 /*
   Breakpoint scale (mobile-first):
-    sm  ≥ 30rem  ( 480px) — two-column category grid
-    md  ≥ 48rem  ( 768px) — desktop nav, featured card side-by-side
-    lg  ≥ 64rem  (1024px) — larger hero type, five-column category grid
+    sm  ≥ 30rem  ( 480px) — 2-col recipe grid and category grid on landscape phones
+    md  ≥ 48rem  ( 768px) — tablet: inline nav, hero bump, 3-col category,
+                             horizontal featured card, two-column recipe detail
+    lg  ≥ 64rem  (1024px) — intermediate: page-intro heading size, featured card height
+    xl  ≥ 75rem  (1200px) — desktop: full hero layout, 5-col category,
+                             3-col recipe grid, sticky ingredients sidebar
 */
+
 
 /* ── sm: ≥ 480 px ───────────────────────────── */
 @media (min-width: 30rem) {
-  /* Homepage category grid: 2 columns */
+
+  /* Two-column grids on landscape phones */
   .category-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  /* Recipe grid: 2 columns */
   .recipe-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-/* ── md: ≥ 768 px ───────────────────────────── */
+
+/* ── md: ≥ 768 px — tablet ──────────────────── */
 @media (min-width: 48rem) {
 
-  /* ── Header nav: show links, hide hamburger ── */
-  .nav-toggle {
+  /* ── Header: show inline nav links, hide hamburger button ── */
+  .hamburger {
     display: none;
   }
 
   .nav-list {
-    /* Override mobile hidden/absolute state */
     display: flex;
     position: static;
     flex-direction: row;
@@ -1321,18 +1447,42 @@ h6 {
     box-shadow: none;
   }
 
-  /* Underline indicator on desktop (replaces bold-only mobile style) */
+  /* Active-page underline replaces the mobile bold-only style */
   .nav-link {
     padding-block: var(--space-xs);
     border-bottom: 2px solid transparent;
   }
 
   .nav-link:hover,
-  .nav-link[aria-current="page"] {
+  .nav-link[aria-current="page"],
+  .nav-link.current-page {
     border-bottom-color: var(--color-sage);
   }
 
-  /* ── Filter bar: allow wrapping at tablet ── */
+  /* ── Hero: larger type and more vertical breathing room ── */
+  .hero {
+    padding-block: calc(var(--space-3xl) + var(--space-2xl));
+  }
+
+  .hero__headline {
+    font-size: var(--text-4xl);
+  }
+
+  .hero__subheading {
+    font-size: var(--text-xl);
+  }
+
+  /* ── Section header ── */
+  .section-header__title {
+    font-size: var(--text-3xl);
+  }
+
+  /* ── Category grid: 3 columns at tablet ── */
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* ── Filter bar: wrap to multiple rows instead of horizontal scroll ── */
   .filter-bar {
     overflow-x: visible;
   }
@@ -1341,7 +1491,7 @@ h6 {
     flex-wrap: wrap;
   }
 
-  /* ── Featured recipe card: side-by-side ── */
+  /* ── Featured recipe card: horizontal layout (image left, content right) ── */
   .recipe-card--featured {
     flex-direction: row;
     align-items: stretch;
@@ -1351,11 +1501,12 @@ h6 {
     flex: 1 1 45%;
   }
 
-  /* Image fills the full card height in the side-by-side layout */
   .recipe-card--featured .recipe-card__image {
     height: 100%;
+    width: 100%;
     min-height: 20rem;
     aspect-ratio: unset;
+    object-fit: cover;
   }
 
   .recipe-card--featured .recipe-card__body {
@@ -1363,40 +1514,17 @@ h6 {
     padding: var(--space-2xl);
   }
 
-  /* ── Section header: larger title ── */
-  .section-header__title {
-    font-size: var(--text-3xl);
-  }
-
-  /* ── Hero: slightly larger headline ── */
-  .hero__headline {
-    font-size: var(--text-4xl);
-  }
-
-  /* ── Recipe detail: two-column body ── */
+  /* ── Recipe detail: two-column layout — ingredients | instructions ── */
+  /*
+    align-items: start on .recipe-body (set in base styles) is required;
+    without it the left column stretches full height and sticky won't scroll.
+  */
   .recipe-body {
     grid-template-columns: 1fr 2fr;
     gap: var(--space-3xl);
   }
 
-  /*
-    Sticky ingredients column.
-    top = approx header height (4.5rem) + breathing room (--space-lg).
-    max-height + overflow-y lets the list scroll independently if it's
-    taller than the viewport — without this a very long ingredient list
-    could push the sticky behaviour past the instructions column.
-  */
-  .recipe-ingredients {
-    position: sticky;
-    top: calc(4.5rem + var(--space-lg));
-    max-height: calc(100svh - 6rem);
-    overflow-y: auto;
-    scrollbar-width: thin;
-    scrollbar-color: var(--color-border) transparent;
-    padding-right: var(--space-sm);
-  }
-
-  /* ── Recipe hero: text left, image right ── */
+  /* ── Recipe hero (detail page): text left, image right ── */
   .recipe-hero__inner {
     flex-direction: row;
     align-items: center;
@@ -1415,16 +1543,37 @@ h6 {
     font-size: var(--text-4xl);
   }
 
-  /* ── Related recipes: 3 columns at tablet ── */
+  /* ── Related recipes: 3 columns ── */
   .related-recipes .recipe-grid {
     grid-template-columns: repeat(3, 1fr);
   }
 }
 
-/* ── lg: ≥ 1024 px ──────────────────────────── */
+
+/* ── lg: ≥ 1024 px — intermediate ───────────── */
 @media (min-width: 64rem) {
 
-  /* ── Hero: two-column layout with image ── */
+  /* Page intro heading bumps one step before full desktop */
+  .page-intro__title {
+    font-size: var(--text-4xl);
+  }
+
+  /* Featured card image grows slightly at this intermediate width */
+  .recipe-card--featured .recipe-card__image {
+    min-height: 24rem;
+  }
+}
+
+
+/* ── xl: ≥ 1200 px — desktop ────────────────── */
+@media (min-width: 75rem) {
+
+  /* ── Hero: full two-column layout, viewport height, largest type ── */
+  .hero {
+    min-height: 100svh;
+    padding-block: calc(var(--space-3xl) + var(--space-3xl));
+  }
+
   .hero__inner {
     flex-direction: row;
     align-items: center;
@@ -1435,43 +1584,74 @@ h6 {
     flex: 1 1 50%;
   }
 
+  /* Decorative image column — hidden on smaller viewports via display: none */
   .hero__image-wrap {
     display: block;
     flex: 1 1 50%;
   }
 
-  /* Headline at maximum size */
   .hero__headline {
     font-size: var(--text-5xl);
   }
 
-  /* Hero fills a full viewport height on large screens */
-  .hero {
-    min-height: 100svh;
-  }
-
-  /* ── Category grid: all 5 across ── */
+  /* ── Category grid: 5 columns at desktop ── */
   .category-grid {
     grid-template-columns: repeat(5, 1fr);
   }
 
-  /* ── Recipe grid: 3 columns ── */
+  /* ── Recipe grid: 3 columns at desktop ── */
   .recipe-grid {
     grid-template-columns: repeat(3, 1fr);
   }
 
-  /* ── Featured card: taller image on large screens ── */
+  /* ── Featured card: full-height taller image at desktop ── */
   .recipe-card--featured .recipe-card__image {
     min-height: 26rem;
   }
 
-  /* ── Page intro: larger heading ── */
-  .page-intro__title {
-    font-size: var(--text-4xl);
-  }
-
-  /* ── Recipe detail: larger hero title ── */
+  /* ── Recipe hero title: largest size at desktop ── */
   .recipe-hero__title {
     font-size: var(--text-5xl);
+  }
+
+  /* ── Sticky ingredients sidebar ── */
+  /*
+    top = sticky header height (≈ 4.5rem) + breathing room (--space-lg).
+    max-height + overflow-y lets a tall ingredient list scroll inside the
+    sidebar without pulling the sticky position past the instructions column.
+  */
+  .recipe-ingredients {
+    position: sticky;
+    top: calc(4.5rem + var(--space-lg));
+    max-height: calc(100svh - 6rem);
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) transparent;
+    padding-right: var(--space-sm);
+  }
+}
+
+
+/* ── prefers-reduced-motion ─────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  /* Disable smooth scrolling so sudden jumps don't cause vestibular issues */
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hamburger-bar,
+  .hamburger {
+    transition: none;
+  }
+
+  /* Kill the hero page-load animation */
+  .hero__content {
+    animation: none;
+  }
+
+  /* Keep the back-to-top fade but drop the slide transform */
+  .back-to-top {
+    transform: none;
+    transition: opacity var(--transition-base), visibility var(--transition-base);
   }
 }
